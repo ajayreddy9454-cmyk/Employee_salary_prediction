@@ -1,0 +1,47 @@
+{
+  "dataset_name": "Employee Salary Dataset (Synthetic Academic Dataset)",
+  "source": "Reproducibly generated synthetic dataset (backend/training/generate_dataset.py, seed=42) for BTech AI & ML Project 3",
+  "is_synthetic": true,
+  "license": "MIT (Educational & Research Use)",
+  "total_raw_rows": 1220,
+  "target_variable": "salary_inr",
+  "target_description": "Annual gross employee compensation in Indian Rupees (INR). Displayed in both INR and LPA (Lakhs Per Annum = INR / 100,000).",
+  "features": [
+    {
+      "name": "years_of_experience",
+      "type": "numerical",
+      "description": "Total relevant industry experience in years (0 to 25)."
+    },
+    {
+      "name": "job_role",
+      "type": "categorical",
+      "description": "Primary job title or role in the organization."
+    },
+    {
+      "name": "education",
+      "type": "categorical",
+      "description": "Highest completed academic qualification."
+    },
+    {
+      "name": "skills",
+      "type": "categorical",
+      "description": "Primary technical skill domain."
+    },
+    {
+      "name": "employment_type",
+      "type": "categorical",
+      "description": "Employment arrangement (Full-Time, Remote Full-Time, Contract, Internship)."
+    },
+    {
+      "name": "previous_salary_inr",
+      "type": "numerical",
+      "description": "Previous annual salary in INR (0 if fresher or unavailable)."
+    }
+  ],
+  "limitations": [
+    "This is a clearly labelled synthetic dataset created for academic development and demonstration, not real-world corporate payroll records.",
+    "Real-world salaries vary significantly by company tier, city/location, negotiation, equity/RSUs, and market cycles, which are not captured here.",
+    "Model predictions are statistical estimates learned from this synthetic dataset and should not be used for actual HR compensation decisions."
+  ]
+}
+

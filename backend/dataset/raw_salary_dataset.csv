@@ -1,0 +1,1221 @@
+years_of_experience,job_role,education,skills,employment_type,previous_salary_inr,salary_inr
+1.8,ML Engineer,B.Sc / BCA,SQL & Data Analytics,Remote Full-Time,670000.0,819200.0
+7.2,Cloud Architect,B.Tech / B.E.,Testing & Automation,Full-Time,1423000.0,1992000.0
+3.7,Product Manager,MBA,System Design & Microservices,Full-Time,1207000.0,1628600.0
+2.9,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,0.0,1036900.0
+6.7,Cloud Architect,MCA / M.Sc,Python & Machine Learning,Full-Time,1532000.0,2004900.0
+5.0,Software Developer,M.Tech / M.E.,React & Node.js,Remote Full-Time,1057000.0,-45000.0
+3.5,ML Engineer,B.Tech / B.E.,UI/UX & Figma,Full-Time,922000.0,1284700.0
+3.3,Frontend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,632000.0,946200.0
+6.8,DevOps Engineer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,1171000.0,1628400.0
+6.0,Data Analyst,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Remote Full-Time,858000.0,1239100.0
+0.9,Software Developer,Ph.D.,React & Node.js,Full-Time,0.0,835600.0
+9.8,ML Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,1417000.0,2292000.0
+5.8,Software Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,1114000.0,1789800.0
+1.8,Software Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,508000.0,670700.0
+2.0,Backend Developer,MCA / M.Sc,React & Node.js,Full-Time,632000.0,946200.0
+1.9,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,619000.0,912600.0
+3.8,Software Developer,MCA / M.Sc,Python & Machine Learning,Contract,858000.0,1215700.0
+1.5,Data Analyst,B.Tech / B.E.,React & Node.js,Contract,516000.0,718500.0
+3.8,UI/UX Designer,B.Sc / BCA,SQL & Data Analytics,Full-Time,679000.0,1031400.0
+3.9,Backend Developer,M.Tech / M.E.,Python & Machine Learning,Contract,916000.0,0.0
+1.5,Software Developer,M.Tech / M.E.,Testing & Automation,Full-Time,0.0,954000.0
+10.4,DevOps Engineer,Ph.D.,Java & Spring Boot,Contract,1826000.0,2812000.0
+6.7,Data Analyst,MCA / M.Sc,UI/UX & Figma,Full-Time,1108000.0,1383100.0
+2.9,Data Analyst,MCA / M.Sc,SQL & Data Analytics,Full-Time,607000.0,893300.0
+4.9,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,995000.0,1191400.0
+5.4,Cloud Architect,M.Tech / M.E.,Testing & Automation,Remote Full-Time,1378000.0,1840700.0
+8.9,QA Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1268000.0,2204600.0
+3.2,Cloud Architect,B.Tech / B.E.,Java & Spring Boot,Full-Time,0.0,1466300.0
+3.2,Software Developer,High School / Diploma,System Design & Microservices,Full-Time,0.0,823800.0
+8.3,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1394000.0,1825700.0
+11.4,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,2560900.0
+6.0,QA Engineer,MBA,SQL & Data Analytics,Full-Time,1115000.0,1568400.0
+4.0,Data Analyst,M.Tech / M.E.,UI/UX & Figma,Remote Full-Time,844000.0,1176200.0
+5.4,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1002000.0,1398900.0
+0.9,Data Analyst,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,282200.0
+7.5,Data Scientist,B.Tech / B.E.,SQL & Data Analytics,Full-Time,,1746200.0
+7.1,Software Developer,MBA,System Design & Microservices,Full-Time,1437000.0,2057300.0
+1.8,Data Scientist,B.Sc / BCA,Java & Spring Boot,Remote Full-Time,578000.0,891700.0
+5.3,DevOps Engineer,B.Tech / B.E.,Java & Spring Boot,Full-Time,953000.0,1519400.0
+7.5,ML Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1392000.0,1713200.0
+3.8,UI/UX Designer,B.Tech / B.E.,System Design & Microservices,Full-Time,766000.0,1122200.0
+4.3,ML Engineer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,0.0,2011100.0
+0.6,ML Engineer,High School / Diploma,Python & Machine Learning,Full-Time,0.0,25000000.0
+1.0,Backend Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,639000.0,911800.0
+5.9,Product Manager,MCA / M.Sc,Java & Spring Boot,Full-Time,0.0,1846900.0
+2.4,DevOps Engineer,B.Tech / B.E.,System Design & Microservices,Full-Time,796000.0,1024800.0
+0.6,Frontend Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,0.0,751600.0
+4.9,Cloud Architect,High School / Diploma,Python & Machine Learning,Contract,850000.0,1265500.0
+2.2,DevOps Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,802000.0,1058200.0
+6.0,ML Engineer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1635100.0
+0.5,DevOps Engineer,MCA / M.Sc,UI/UX & Figma,Internship,0.0,271600.0
+0.3,Data Scientist,MCA / M.Sc,SQL & Data Analytics,Internship,0.0,264700.0
+0.1,Data Analyst,B.Tech / B.E.,Testing & Automation,Internship,0.0,207000.0
+4.8,Full Stack Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,974000.0,1202700.0
+1.7,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,617000.0,832400.0
+6.5,Data Analyst,B.Tech / B.E.,Java & Spring Boot,Full-Time,982000.0,1589900.0
+6.4,Data Analyst,M.Tech / M.E.,Java & Spring Boot,Contract,1124000.0,1586100.0
+5.6,Backend Developer,B.Tech / B.E.,React & Node.js,Contract,1045000.0,1123400.0
+10.2,Data Scientist,B.Sc / BCA,SQL & Data Analytics,Contract,1521000.0,1864900.0
+1.0,Data Scientist,High School / Diploma,React & Node.js,Remote Full-Time,516000.0,632900.0
+11.7,Cloud Architect,Ph.D.,System Design & Microservices,Remote Full-Time,2389000.0,3410100.0
+11.3,Frontend Developer,MBA,Java & Spring Boot,Full-Time,0.0,2398400.0
+2.8,Data Analyst,B.Sc / BCA,React & Node.js,Full-Time,560000.0,770800.0
+5.0,Data Analyst,B.Tech / B.E.,Java & Spring Boot,Remote Full-Time,852000.0,1478500.0
+3.4,QA Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,578000.0,902900.0
+2.3,Frontend Developer,High School / Diploma,Cloud & DevOps (AWS/K8s),Full-Time,462000.0,582800.0
+5.2,Data Scientist,Ph.D.,UI/UX & Figma,Full-Time,1385000.0,1528500.0
+0.8,QA Engineer,B.Sc / BCA,SQL & Data Analytics,Internship,0.0,205600.0
+2.2,Product Manager,Ph.D.,Java & Spring Boot,Full-Time,1126000.0,1245200.0
+3.1,Product Manager,B.Tech / B.E.,React & Node.js,Full-Time,924000.0,1379800.0
+2.6,Cloud Architect,High School / Diploma,Python & Machine Learning,Full-Time,0.0,925700.0
+1.2,QA Engineer,M.Tech / M.E.,React & Node.js,Full-Time,452000.0,741400.0
+4.4,ML Engineer,High School / Diploma,UI/UX & Figma,Contract,782000.0,799800.0
+18.3,Data Scientist,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,2670000.0,3448600.0
+1.1,Product Manager,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,1012700.0
+0.7,Data Scientist,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,300200.0
+3.8,Software Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,783000.0,1041100.0
+0.8,Data Analyst,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,235700.0
+1.0,Data Analyst,M.Tech / M.E.,Java & Spring Boot,Full-Time,526000.0,756700.0
+17.0,DevOps Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,2509000.0,3322500.0
+2.9,Frontend Developer,B.Tech / B.E.,React & Node.js,Remote Full-Time,703000.0,955200.0
+0.4,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,624600.0
+3.7,Software Developer,B.Sc / BCA,System Design & Microservices,Full-Time,0.0,981200.0
+6.3,Full Stack Developer,High School / Diploma,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1181000.0
+3.7,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,742000.0,877800.0
+2.0,Backend Developer,MBA,UI/UX & Figma,Full-Time,0.0,939700.0
+4.5,Software Developer,MBA,Python & Machine Learning,Remote Full-Time,911000.0,1172700.0
+9.2,QA Engineer,High School / Diploma,Python & Machine Learning,Full-Time,994000.0,1359400.0
+4.3,Full Stack Developer,MCA / M.Sc,Testing & Automation,Contract,936000.0,1235200.0
+9.5,Backend Developer,B.Sc / BCA,Testing & Automation,Full-Time,0.0,1612600.0
+2.8,ML Engineer,M.Tech / M.E.,UI/UX & Figma,Full-Time,943000.0,1239700.0
+5.7,Product Manager,High School / Diploma,React & Node.js,Remote Full-Time,0.0,1582200.0
+4.3,QA Engineer,B.Tech / B.E.,Java & Spring Boot,Full-Time,671000.0,1080600.0
+0.8,Data Scientist,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,888000.0
+2.1,Full Stack Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,687000.0,912300.0
+3.7,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,1182800.0
+5.1,Product Manager,B.Tech / B.E.,System Design & Microservices,Full-Time,1297000.0,1367700.0
+4.4,Data Analyst,M.Tech / M.E.,Java & Spring Boot,Remote Full-Time,943000.0,1231700.0
+2.3,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,0.0,1049000.0
+12.5,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,1809000.0,2654200.0
+2.9,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Contract,0.0,1012600.0
+6.7,Software Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,1160000.0,1506800.0
+2.7,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,681000.0,932900.0
+4.0,UI/UX Designer,Ph.D.,Testing & Automation,Full-Time,981000.0,1311300.0
+3.1,QA Engineer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1039200.0
+8.5,DevOps Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1326000.0,1893900.0
+2.6,QA Engineer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,486000.0,764000.0
+8.2,QA Engineer,B.Tech / B.E.,React & Node.js,Full-Time,1086000.0,1580500.0
+0.9,DevOps Engineer,B.Tech / B.E.,React & Node.js,Internship,0.0,282700.0
+3.6,Software Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,1005000.0,1355300.0
+4.0,Software Developer,MBA,Python & Machine Learning,Full-Time,943000.0,1286200.0
+5.9,Backend Developer,B.Sc / BCA,React & Node.js,Full-Time,954000.0,1292100.0
+11.6,Full Stack Developer,MCA / M.Sc,UI/UX & Figma,Remote Full-Time,1594000.0,2523200.0
+3.5,Full Stack Developer,MBA,Python & Machine Learning,Full-Time,992000.0,1284100.0
+5.8,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,936000.0,1441500.0
+6.5,Data Scientist,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,1205000.0,1773500.0
+7.2,UI/UX Designer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1055000.0,1532700.0
+6.8,ML Engineer,High School / Diploma,System Design & Microservices,Full-Time,928000.0,1187900.0
+1.8,Backend Developer,B.Sc / BCA,React & Node.js,Full-Time,567000.0,764500.0
+3.2,Frontend Developer,MCA / M.Sc,React & Node.js,Remote Full-Time,761000.0,1005600.0
+2.8,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Full-Time,783000.0,1144000.0
+2.3,UI/UX Designer,MBA,Testing & Automation,Full-Time,683000.0,911600.0
+17.5,Frontend Developer,MCA / M.Sc,System Design & Microservices,Remote Full-Time,,3553100.0
+8.9,Software Developer,B.Tech / B.E.,React & Node.js,Remote Full-Time,1403000.0,1929300.0
+3.6,Frontend Developer,B.Sc / BCA,Python & Machine Learning,Full-Time,703000.0,978600.0
+5.8,QA Engineer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1318000.0
+3.5,Data Analyst,MCA / M.Sc,UI/UX & Figma,Full-Time,769000.0,1141700.0
+8.1,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,0.0,2202600.0
+6.9,Cloud Architect,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1525000.0,1943800.0
+4.5,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1318400.0
+2.3,Software Developer,MCA / M.Sc,System Design & Microservices,Full-Time,0.0,996500.0
+2.1,Cloud Architect,B.Sc / BCA,UI/UX & Figma,Contract,809000.0,967100.0
+4.3,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,846000.0,1184400.0
+8.4,Product Manager,B.Sc / BCA,Java & Spring Boot,Full-Time,1300000.0,1795000.0
+0.9,Frontend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,248400.0
+1.9,Cloud Architect,MCA / M.Sc,System Design & Microservices,Remote Full-Time,0.0,1315500.0
+0.7,Full Stack Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,0.0,814000.0
+5.5,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,,1151700.0
+5.5,QA Engineer,B.Tech / B.E.,UI/UX & Figma,Contract,768000.0,1283800.0
+2.0,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,580000.0,796600.0
+2.4,Backend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,686000.0,737600.0
+0.7,Software Developer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,0.0,742800.0
+5.7,Software Developer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,1012000.0,1429900.0
+0.5,Data Analyst,Ph.D.,React & Node.js,Internship,0.0,267200.0
+2.3,Backend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,636000.0,828100.0
+4.5,UI/UX Designer,B.Tech / B.E.,Python & Machine Learning,Full-Time,802000.0,1085800.0
+2.4,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,1021100.0
+7.3,DevOps Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1376000.0,1901700.0
+10.6,UI/UX Designer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,2457600.0
+3.6,QA Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,614000.0,871300.0
+14.2,Backend Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Contract,1704000.0,2017000.0
+1.6,QA Engineer,B.Tech / B.E.,UI/UX & Figma,Contract,0.0,684500.0
+3.6,Data Scientist,B.Tech / B.E.,Testing & Automation,Full-Time,800000.0,1104800.0
+6.3,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,1079000.0,1398000.0
+1.0,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,784800.0
+1.7,Full Stack Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,624000.0,1110600.0
+2.2,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,549000.0,890000.0
+3.5,Cloud Architect,B.Sc / BCA,Testing & Automation,Contract,0.0,1310400.0
+3.2,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,858300.0
+3.2,Product Manager,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,903000.0,1260300.0
+1.0,DevOps Engineer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,736000.0,679500.0
+3.8,Full Stack Developer,B.Sc / BCA,SQL & Data Analytics,Full-Time,0.0,1071600.0
+2.5,Software Developer,,UI/UX & Figma,Full-Time,513000.0,780900.0
+0.2,Software Developer,B.Sc / BCA,Java & Spring Boot,Internship,0.0,183000.0
+6.9,Data Analyst,MCA / M.Sc,UI/UX & Figma,Full-Time,1089000.0,1709400.0
+2.1,Full Stack Developer,MBA,Java & Spring Boot,Full-Time,799000.0,1092600.0
+4.9,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,1339700.0
+2.1,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,651000.0,937300.0
+5.5,Frontend Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,919000.0,1279600.0
+6.1,DevOps Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1222000.0,1841200.0
+8.1,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,1383000.0,1684700.0
+4.6,Data Scientist,,UI/UX & Figma,Remote Full-Time,1050000.0,1348100.0
+12.2,Data Analyst,MBA,System Design & Microservices,Full-Time,1783000.0,2357100.0
+4.9,Software Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,794000.0,1221600.0
+6.9,Cloud Architect,B.Tech / B.E.,React & Node.js,Remote Full-Time,0.0,2078600.0
+0.5,Backend Developer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,690800.0
+7.8,Frontend Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,1361000.0,1761800.0
+3.6,DevOps Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,1182200.0
+6.5,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,1503300.0
+11.0,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,1577000.0,2025100.0
+6.3,Frontend Developer,B.Sc / BCA,System Design & Microservices,Full-Time,975000.0,1264800.0
+7.4,UI/UX Designer,B.Sc / BCA,Testing & Automation,Full-Time,998000.0,1290600.0
+0.3,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Internship,0.0,255900.0
+4.3,Frontend Developer,High School / Diploma,React & Node.js,Remote Full-Time,663000.0,971500.0
+6.3,Full Stack Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,1147000.0,1501400.0
+3.8,Product Manager,B.Tech / B.E.,React & Node.js,Contract,1105000.0,1210400.0
+8.9,Frontend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,1386000.0,1974700.0
+3.5,Software Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,853000.0,1296000.0
+6.4,DevOps Engineer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1269000.0,1701700.0
+1.5,DevOps Engineer,B.Sc / BCA,Testing & Automation,Contract,584000.0,777400.0
+3.7,Cloud Architect,M.Tech / M.E.,SQL & Data Analytics,Contract,0.0,1350300.0
+3.9,Full Stack Developer,M.Tech / M.E.,React & Node.js,Full-Time,889000.0,1255500.0
+1.0,Product Manager,M.Tech / M.E.,UI/UX & Figma,Full-Time,824000.0,1198700.0
+0.1,Full Stack Developer,MBA,Testing & Automation,Internship,0.0,256100.0
+4.0,QA Engineer,B.Tech / B.E.,Java & Spring Boot,Remote Full-Time,726000.0,1020300.0
+1.1,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,695400.0
+5.1,UI/UX Designer,B.Sc / BCA,React & Node.js,Contract,804000.0,1073300.0
+5.7,Frontend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,1368900.0
+4.8,Data Analyst,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,798000.0,1205700.0
+6.6,Product Manager,MBA,Cloud & DevOps (AWS/K8s),Full-Time,1505000.0,1858700.0
+1.2,Product Manager,B.Sc / BCA,Python & Machine Learning,Full-Time,708000.0,911100.0
+4.2,ML Engineer,B.Tech / B.E.,Java & Spring Boot,Contract,984000.0,1181600.0
+3.2,QA Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,545000.0,818600.0
+2.3,Backend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,698000.0,1130300.0
+4.5,ML Engineer,MCA / M.Sc,SQL & Data Analytics,Full-Time,1013000.0,1447200.0
+20.6,Cloud Architect,B.Tech / B.E.,Python & Machine Learning,Full-Time,2839000.0,4023000.0
+1.3,Data Scientist,M.Tech / M.E.,Python & Machine Learning,Contract,778000.0,1059700.0
+8.8,Frontend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,1995000.0
+3.4,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,660000.0,1009400.0
+3.1,Frontend Developer,MBA,Java & Spring Boot,Full-Time,815000.0,966800.0
+5.2,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,940000.0,1109700.0
+9.4,Cloud Architect,B.Tech / B.E.,Testing & Automation,Contract,1804000.0,2253200.0
+4.5,Data Analyst,B.Tech / B.E.,Java & Spring Boot,Remote Full-Time,787000.0,1115200.0
+4.3,QA Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,764000.0,1031100.0
+2.6,Backend Developer,B.Sc / BCA,Python & Machine Learning,Full-Time,,862600.0
+6.7,Software Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,1109000.0,1757200.0
+5.1,Data Scientist,M.Tech / M.E.,Java & Spring Boot,Full-Time,1184000.0,1821800.0
+0.9,Backend Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,0.0,749900.0
+5.2,DevOps Engineer,M.Tech / M.E.,Java & Spring Boot,Full-Time,0.0,1587900.0
+0.5,Frontend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,699800.0
+1.7,Frontend Developer,MBA,SQL & Data Analytics,Full-Time,638000.0,840600.0
+0.9,Product Manager,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,363200.0
+9.2,Full Stack Developer,B.Tech / B.E.,SQL & Data Analytics,Contract,1254000.0,1578200.0
+4.1,Product Manager,M.Tech / M.E.,Java & Spring Boot,Full-Time,1099000.0,1473500.0
+0.7,Frontend Developer,M.Tech / M.E.,System Design & Microservices,Internship,0.0,253200.0
+2.2,Frontend Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,575000.0,795800.0
+2.1,DevOps Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,686000.0,1008800.0
+0.7,Software Developer,MBA,React & Node.js,Internship,0.0,264900.0
+3.6,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,775000.0,1074900.0
+12.1,Data Scientist,B.Sc / BCA,Java & Spring Boot,Full-Time,0.0,2571200.0
+4.9,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,0.0,1419800.0
+2.2,DevOps Engineer,MBA,SQL & Data Analytics,Full-Time,0.0,1236600.0
+5.6,Data Scientist,MBA,Testing & Automation,Remote Full-Time,0.0,1834600.0
+5.1,Product Manager,High School / Diploma,Testing & Automation,Full-Time,920000.0,1057900.0
+0.5,Software Developer,B.Sc / BCA,System Design & Microservices,Internship,,223100.0
+2.5,UI/UX Designer,B.Tech / B.E.,Testing & Automation,Full-Time,527000.0,703000.0
+6.3,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,1018000.0,1447800.0
+3.0,ML Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,810000.0,1057800.0
+1.9,Frontend Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,0.0,921000.0
+21.0,Software Developer,M.Tech / M.E.,React & Node.js,Full-Time,2961000.0,3579300.0
+0.3,Software Developer,B.Tech / B.E.,UI/UX & Figma,Internship,0.0,207900.0
+4.2,Backend Developer,High School / Diploma,SQL & Data Analytics,Full-Time,0.0,802600.0
+4.5,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,799000.0,1054000.0
+8.4,Data Analyst,B.Tech / B.E.,React & Node.js,Remote Full-Time,1277000.0,1955300.0
+7.4,Cloud Architect,B.Tech / B.E.,Python & Machine Learning,Contract,0.0,2212800.0
+0.8,Software Developer,M.Tech / M.E.,Testing & Automation,Remote Full-Time,0.0,758100.0
+1.8,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,550000.0,769500.0
+4.6,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Contract,914000.0,1212800.0
+15.6,Full Stack Developer,M.Tech / M.E.,Testing & Automation,Full-Time,2426000.0,3047200.0
+5.1,Cloud Architect,B.Tech / B.E.,React & Node.js,Full-Time,1320000.0,1674200.0
+2.5,Cloud Architect,B.Sc / BCA,SQL & Data Analytics,Remote Full-Time,838000.0,1001600.0
+6.5,Data Scientist,MCA / M.Sc,SQL & Data Analytics,Contract,1130000.0,1692300.0
+6.5,Software Developer,MBA,System Design & Microservices,Full-Time,1239000.0,1747800.0
+5.4,ML Engineer,B.Sc / BCA,Testing & Automation,Full-Time,0.0,1333700.0
+5.1,UI/UX Designer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1478800.0
+6.3,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,989000.0,1382600.0
+3.7,Data Analyst,M.Tech / M.E.,Python & Machine Learning,Full-Time,,1169000.0
+6.5,ML Engineer,Ph.D.,Cloud & DevOps (AWS/K8s),Remote Full-Time,1451000.0,2222300.0
+4.0,QA Engineer,MCA / M.Sc,Testing & Automation,Remote Full-Time,752000.0,1112800.0
+6.4,Data Scientist,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1134000.0,1505400.0
+4.2,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,799000.0,1144400.0
+1.0,Software Developer,M.Tech / M.E.,Testing & Automation,Full-Time,604000.0,625400.0
+1.5,Full Stack Developer,MCA / M.Sc,System Design & Microservices,Full-Time,587000.0,846600.0
+7.3,DevOps Engineer,,Testing & Automation,Full-Time,1098000.0,1691400.0
+4.7,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,,1279100.0
+5.9,QA Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,811000.0,1338200.0
+3.1,Software Developer,MBA,System Design & Microservices,Remote Full-Time,0.0,1338600.0
+2.1,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Full-Time,529000.0,828300.0
+7.4,Full Stack Developer,MBA,Python & Machine Learning,Full-Time,1351000.0,2293500.0
+5.8,Backend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,979000.0,1636700.0
+8.3,Frontend Developer,B.Sc / BCA,SQL & Data Analytics,Full-Time,0.0,1636700.0
+0.0,DevOps Engineer,B.Sc / BCA,Python & Machine Learning,Internship,0.0,246800.0
+0.5,Data Scientist,Ph.D.,Testing & Automation,Remote Full-Time,0.0,967800.0
+7.1,DevOps Engineer,M.Tech / M.E.,React & Node.js,Full-Time,1460000.0,1946400.0
+9.3,ML Engineer,Ph.D.,Cloud & DevOps (AWS/K8s),Full-Time,1951000.0,2904800.0
+2.1,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,579000.0,717400.0
+2.5,DevOps Engineer,M.Tech / M.E.,Testing & Automation,Full-Time,773000.0,1038100.0
+6.8,DevOps Engineer,Ph.D.,System Design & Microservices,Full-Time,0.0,2012500.0
+2.1,Software Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,599000.0,845900.0
+2.1,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,637000.0,979800.0
+1.2,Data Scientist,MCA / M.Sc,React & Node.js,Full-Time,747000.0,915400.0
+3.1,Frontend Developer,B.Tech / B.E.,React & Node.js,Full-Time,663000.0,819900.0
+1.8,DevOps Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,803000.0,1093500.0
+4.5,Data Analyst,B.Tech / B.E.,Python & Machine Learning,Contract,820000.0,1052400.0
+0.8,Backend Developer,B.Sc / BCA,SQL & Data Analytics,Internship,0.0,204000.0
+4.6,Full Stack Developer,B.Sc / BCA,Testing & Automation,Full-Time,0.0,1037400.0
+3.8,Data Analyst,B.Tech / B.E.,React & Node.js,Remote Full-Time,706000.0,1034700.0
+5.4,Cloud Architect,MCA / M.Sc,Java & Spring Boot,Full-Time,1319000.0,1710400.0
+0.6,DevOps Engineer,B.Tech / B.E.,React & Node.js,Internship,0.0,268900.0
+7.5,Frontend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1257000.0,1753800.0
+8.7,Data Scientist,MBA,React & Node.js,Full-Time,1494000.0,2394800.0
+9.4,DevOps Engineer,B.Tech / B.E.,React & Node.js,Full-Time,1430000.0,2262700.0
+7.4,Data Analyst,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,1311000.0,2115400.0
+6.2,Cloud Architect,B.Sc / BCA,UI/UX & Figma,Full-Time,1027000.0,1607400.0
+9.0,DevOps Engineer,MBA,UI/UX & Figma,Full-Time,0.0,2303100.0
+0.9,UI/UX Designer,MBA,System Design & Microservices,Contract,0.0,802600.0
+7.3,Software Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,1067000.0,1456900.0
+0.5,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,0.0,750700.0
+10.9,QA Engineer,MBA,React & Node.js,Contract,1686000.0,2371600.0
+5.9,Software Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1026000.0,1336100.0
+9.6,Frontend Developer,MCA / M.Sc,UI/UX & Figma,Full-Time,1468000.0,2008000.0
+5.3,QA Engineer,Ph.D.,UI/UX & Figma,Remote Full-Time,1106000.0,1506700.0
+5.3,Software Developer,B.Tech / B.E.,React & Node.js,Contract,912000.0,1150200.0
+3.7,Data Scientist,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,877000.0,1067800.0
+4.3,Cloud Architect,M.Tech / M.E.,Python & Machine Learning,Full-Time,1386000.0,1647900.0
+10.1,ML Engineer,B.Tech / B.E.,React & Node.js,Full-Time,1757000.0,2302500.0
+0.9,Software Developer,M.Tech / M.E.,SQL & Data Analytics,Internship,0.0,267800.0
+2.7,Full Stack Developer,M.Tech / M.E.,Python & Machine Learning,Contract,816000.0,1241800.0
+5.3,Frontend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,825000.0,1169300.0
+1.9,Cloud Architect,B.Tech / B.E.,Java & Spring Boot,Full-Time,818000.0,1095900.0
+3.2,Software Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,682000.0,967400.0
+11.3,Software Developer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,0.0,2602100.0
+2.5,Frontend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,602000.0,775700.0
+3.2,ML Engineer,MCA / M.Sc,Python & Machine Learning,Contract,959000.0,1318700.0
+7.5,Full Stack Developer,MCA / M.Sc,Python & Machine Learning,Full-Time,1179000.0,1768000.0
+4.1,Data Scientist,B.Tech / B.E.,UI/UX & Figma,Full-Time,858000.0,1110000.0
+9.8,ML Engineer,MCA / M.Sc,System Design & Microservices,Full-Time,1622000.0,2128700.0
+1.4,Data Scientist,MCA / M.Sc,SQL & Data Analytics,Remote Full-Time,705000.0,1138500.0
+2.1,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,597000.0,851600.0
+1.8,Software Developer,B.Tech / B.E.,React & Node.js,Contract,578000.0,798300.0
+7.1,Product Manager,,Testing & Automation,Full-Time,1581000.0,1972300.0
+7.4,Cloud Architect,MCA / M.Sc,System Design & Microservices,Full-Time,1585000.0,2494600.0
+3.0,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,683000.0,966500.0
+4.1,Cloud Architect,B.Tech / B.E.,Java & Spring Boot,Full-Time,1212000.0,1651800.0
+2.7,Data Analyst,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,549000.0,796600.0
+4.6,Full Stack Developer,High School / Diploma,Python & Machine Learning,Contract,652000.0,881200.0
+2.8,Software Developer,B.Sc / BCA,React & Node.js,Full-Time,594000.0,830900.0
+0.1,Software Developer,B.Sc / BCA,SQL & Data Analytics,Internship,0.0,202400.0
+2.0,Frontend Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,598000.0,855800.0
+3.8,Software Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,982000.0,1250900.0
+8.1,Frontend Developer,M.Tech / M.E.,Testing & Automation,Full-Time,1443000.0,1903300.0
+2.1,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,821000.0,1114000.0
+4.5,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,844000.0,1165000.0
+2.2,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,744000.0,1044300.0
+4.8,Data Analyst,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,0.0,1344900.0
+0.1,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Internship,0.0,246600.0
+2.8,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,0.0,1047900.0
+1.5,ML Engineer,MCA / M.Sc,System Design & Microservices,Full-Time,786000.0,1169800.0
+13.0,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,1820000.0,2638400.0
+5.2,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Full-Time,975000.0,1360200.0
+0.8,DevOps Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,856800.0
+3.4,DevOps Engineer,MCA / M.Sc,Python & Machine Learning,Remote Full-Time,917000.0,1181000.0
+3.4,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,0.0,1170900.0
+1.4,DevOps Engineer,B.Sc / BCA,React & Node.js,Contract,524000.0,682200.0
+4.2,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Full-Time,950000.0,1185400.0
+3.9,Frontend Developer,MBA,Testing & Automation,Full-Time,0.0,1258000.0
+1.3,Data Scientist,B.Sc / BCA,UI/UX & Figma,Remote Full-Time,587000.0,883200.0
+17.0,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Contract,2187000.0,3026300.0
+13.9,UI/UX Designer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,1707000.0,2974300.0
+3.1,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,725000.0,863400.0
+0.5,Software Developer,B.Sc / BCA,React & Node.js,Internship,,201300.0
+0.2,Product Manager,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,358700.0
+1.5,Frontend Developer,MBA,React & Node.js,Full-Time,600000.0,915600.0
+2.1,Backend Developer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,960800.0
+10.5,Frontend Developer,B.Tech / B.E.,React & Node.js,Full-Time,1572000.0,2041900.0
+3.4,DevOps Engineer,M.Tech / M.E.,Java & Spring Boot,Full-Time,0.0,1327400.0
+5.2,Product Manager,B.Sc / BCA,React & Node.js,Full-Time,1068000.0,1541400.0
+4.3,Backend Developer,B.Sc / BCA,UI/UX & Figma,Full-Time,710000.0,953600.0
+7.1,Product Manager,B.Sc / BCA,Python & Machine Learning,Contract,1259000.0,1477900.0
+1.6,ML Engineer,MCA / M.Sc,System Design & Microservices,Full-Time,807000.0,1086300.0
+4.1,UI/UX Designer,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,1140600.0
+11.6,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1465000.0,2023700.0
+4.9,Software Developer,B.Sc / BCA,SQL & Data Analytics,Full-Time,837000.0,1165100.0
+2.5,Software Developer,B.Sc / BCA,Testing & Automation,Contract,0.0,828100.0
+6.2,Software Developer,M.Tech / M.E.,React & Node.js,Remote Full-Time,0.0,1892200.0
+5.6,DevOps Engineer,MCA / M.Sc,React & Node.js,Full-Time,0.0,1639900.0
+5.7,Data Analyst,B.Tech / B.E.,Java & Spring Boot,Full-Time,850000.0,1265700.0
+0.3,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,248000.0
+,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,702000.0,806500.0
+4.9,Software Developer,M.Tech / M.E.,React & Node.js,Full-Time,0.0,1426800.0
+6.8,ML Engineer,B.Sc / BCA,Python & Machine Learning,Full-Time,1058000.0,1503700.0
+0.1,Product Manager,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Internship,0.0,320900.0
+3.1,Data Analyst,B.Tech / B.E.,Java & Spring Boot,Remote Full-Time,0.0,1034900.0
+5.4,Frontend Developer,MCA / M.Sc,React & Node.js,Full-Time,914000.0,1386400.0
+1.3,Data Analyst,B.Tech / B.E.,Python & Machine Learning,Full-Time,505000.0,716400.0
+0.3,Frontend Developer,Ph.D.,Testing & Automation,Internship,0.0,218100.0
+1.2,Data Scientist,B.Sc / BCA,Python & Machine Learning,Full-Time,615000.0,845000.0
+1.6,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,808500.0
+2.2,QA Engineer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,508000.0,792600.0
+2.6,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,633000.0,1015000.0
+5.7,Data Analyst,MCA / M.Sc,UI/UX & Figma,Remote Full-Time,987000.0,1363400.0
+1.6,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Full-Time,476000.0,660200.0
+2.4,Data Scientist,B.Tech / B.E.,System Design & Microservices,Full-Time,836000.0,1042600.0
+2.7,Software Developer,B.Tech / B.E.,React & Node.js,Contract,592000.0,1007500.0
+0.3,QA Engineer,MBA,System Design & Microservices,Internship,0.0,255400.0
+3.0,Full Stack Developer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,0.0,1221000.0
+0.0,DevOps Engineer,MBA,UI/UX & Figma,Internship,0.0,238500.0
+4.8,Cloud Architect,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,1296000.0,1699200.0
+4.2,Data Scientist,B.Sc / BCA,SQL & Data Analytics,Full-Time,0.0,1228300.0
+0.9,Software Developer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,0.0,823400.0
+3.6,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,868000.0,1094700.0
+0.2,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,596400.0
+4.1,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,926000.0,1239900.0
+3.5,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,0.0,1338600.0
+0.8,UI/UX Designer,MBA,Python & Machine Learning,Internship,0.0,277900.0
+2.5,Backend Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,795000.0,985700.0
+0.4,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,243700.0
+0.7,UI/UX Designer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,637700.0
+1.1,ML Engineer,M.Tech / M.E.,Java & Spring Boot,Remote Full-Time,747000.0,915900.0
+0.4,Software Developer,M.Tech / M.E.,System Design & Microservices,Full-Time,0.0,726400.0
+4.7,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,998000.0,1701000.0
+5.6,Product Manager,,Python & Machine Learning,Remote Full-Time,1384000.0,1880500.0
+6.2,DevOps Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,1648300.0
+3.2,Software Developer,M.Tech / M.E.,UI/UX & Figma,Full-Time,707000.0,914000.0
+13.7,Frontend Developer,MCA / M.Sc,UI/UX & Figma,Full-Time,1953000.0,2596000.0
+1.3,Data Analyst,Ph.D.,Java & Spring Boot,Full-Time,0.0,781500.0
+8.0,Data Analyst,B.Tech / B.E.,Python & Machine Learning,Contract,1293000.0,1662900.0
+4.4,Frontend Developer,Ph.D.,UI/UX & Figma,Remote Full-Time,1056000.0,1562400.0
+4.6,Backend Developer,B.Tech / B.E.,React & Node.js,Full-Time,949000.0,1343200.0
+3.6,Full Stack Developer,M.Tech / M.E.,React & Node.js,Full-Time,961000.0,1422700.0
+5.9,Backend Developer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,0.0,2049400.0
+3.9,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Contract,0.0,1187000.0
+2.4,Software Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,635000.0,761000.0
+11.3,Full Stack Developer,B.Sc / BCA,Java & Spring Boot,Contract,1553000.0,1929400.0
+2.2,Data Analyst,MBA,Java & Spring Boot,Full-Time,610000.0,964400.0
+6.3,Software Developer,M.Tech / M.E.,System Design & Microservices,Full-Time,1291000.0,1723500.0
+6.4,Software Developer,M.Tech / M.E.,React & Node.js,Full-Time,1115000.0,1757100.0
+6.0,Backend Developer,B.Sc / BCA,React & Node.js,Full-Time,0.0,1356200.0
+4.9,Frontend Developer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1293200.0
+14.4,Backend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,2072000.0,3031000.0
+3.2,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,690000.0,914300.0
+4.5,Data Scientist,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,944000.0,1166900.0
+3.0,QA Engineer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,578000.0,859800.0
+2.6,QA Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,647000.0,1001200.0
+7.0,Full Stack Developer,MCA / M.Sc,SQL & Data Analytics,Remote Full-Time,1162000.0,1776600.0
+0.2,ML Engineer,M.Tech / M.E.,SQL & Data Analytics,Internship,0.0,288800.0
+1.1,Software Developer,Ph.D.,Java & Spring Boot,Contract,719000.0,925600.0
+5.5,Software Developer,MCA / M.Sc,React & Node.js,Full-Time,1059000.0,1356300.0
+3.8,DevOps Engineer,B.Tech / B.E.,React & Node.js,Full-Time,834000.0,1255500.0
+0.3,Software Developer,B.Tech / B.E.,React & Node.js,Internship,0.0,229800.0
+4.5,ML Engineer,MCA / M.Sc,System Design & Microservices,Remote Full-Time,1132000.0,1634300.0
+10.1,DevOps Engineer,Ph.D.,Testing & Automation,Full-Time,0.0,3168200.0
+2.4,UI/UX Designer,Ph.D.,SQL & Data Analytics,Contract,727000.0,990700.0
+3.8,Data Scientist,MCA / M.Sc,Java & Spring Boot,Full-Time,928000.0,1267500.0
+2.1,Software Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,605000.0,864800.0
+10.3,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,1476000.0,2657600.0
+4.5,Software Developer,M.Tech / M.E.,React & Node.js,Remote Full-Time,919000.0,1227500.0
+20.5,Full Stack Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,2661000.0,3179100.0
+7.1,Data Scientist,MCA / M.Sc,Python & Machine Learning,Full-Time,1383000.0,1623100.0
+7.1,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,1079000.0,1718400.0
+3.1,Software Developer,MCA / M.Sc,Python & Machine Learning,Remote Full-Time,716000.0,1069200.0
+5.6,Frontend Developer,B.Sc / BCA,React & Node.js,Full-Time,0.0,1127300.0
+4.4,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,876000.0,1174900.0
+0.8,UI/UX Designer,B.Tech / B.E.,System Design & Microservices,Internship,0.0,238700.0
+3.6,UI/UX Designer,MCA / M.Sc,System Design & Microservices,Full-Time,699000.0,1059200.0
+2.8,Full Stack Developer,MCA / M.Sc,React & Node.js,Remote Full-Time,801000.0,1219700.0
+8.1,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1291000.0,1860400.0
+1.9,UI/UX Designer,B.Tech / B.E.,React & Node.js,Full-Time,521000.0,746200.0
+3.8,Data Analyst,High School / Diploma,SQL & Data Analytics,Contract,524000.0,886800.0
+2.2,Frontend Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,951700.0
+1.6,Backend Developer,B.Tech / B.E.,React & Node.js,Full-Time,601000.0,688300.0
+0.9,Software Developer,B.Tech / B.E.,Testing & Automation,Internship,0.0,246700.0
+1.8,Backend Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,0.0,747100.0
+1.4,Data Analyst,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,859700.0
+4.5,Data Scientist,B.Sc / BCA,SQL & Data Analytics,Full-Time,806000.0,1045100.0
+5.4,Backend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1325200.0
+1.0,ML Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,685000.0,701100.0
+3.4,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,674000.0,1057800.0
+7.7,ML Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,1442000.0,2075700.0
+5.0,UI/UX Designer,B.Tech / B.E.,Java & Spring Boot,Full-Time,870000.0,1142700.0
+9.5,Cloud Architect,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,2291800.0
+4.1,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,897000.0,1127700.0
+9.9,Backend Developer,MBA,Python & Machine Learning,Full-Time,1870000.0,2417400.0
+1.0,Backend Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,575000.0,768900.0
+7.2,Full Stack Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1798400.0
+5.8,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1009000.0,1479100.0
+8.3,Cloud Architect,B.Tech / B.E.,Java & Spring Boot,Full-Time,1579000.0,2373200.0
+3.4,Data Analyst,B.Tech / B.E.,Java & Spring Boot,Contract,629000.0,1038200.0
+3.9,Cloud Architect,M.Tech / M.E.,SQL & Data Analytics,Contract,1145000.0,1332300.0
+1.9,DevOps Engineer,MBA,SQL & Data Analytics,Full-Time,850000.0,1103600.0
+2.4,DevOps Engineer,MCA / M.Sc,Python & Machine Learning,Full-Time,773000.0,1021000.0
+1.9,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,0.0,913500.0
+4.0,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,995000.0,1404400.0
+4.0,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,836000.0,1082900.0
+4.0,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,912000.0,975100.0
+3.2,Data Scientist,Ph.D.,SQL & Data Analytics,Full-Time,1142000.0,1476900.0
+0.8,Cloud Architect,B.Sc / BCA,Testing & Automation,Remote Full-Time,0.0,855200.0
+6.3,Data Analyst,M.Tech / M.E.,Java & Spring Boot,Full-Time,1118000.0,1583800.0
+13.1,Cloud Architect,B.Sc / BCA,Python & Machine Learning,Full-Time,1909000.0,2550300.0
+6.3,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,1502000.0
+2.6,Product Manager,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1410900.0
+3.7,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Full-Time,862000.0,1183600.0
+5.0,Software Developer,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,913000.0,1466500.0
+4.6,Backend Developer,M.Tech / M.E.,UI/UX & Figma,Full-Time,0.0,1616600.0
+2.2,Frontend Developer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,0.0,984400.0
+1.3,Product Manager,MBA,UI/UX & Figma,Full-Time,938000.0,1158000.0
+8.6,DevOps Engineer,Ph.D.,Cloud & DevOps (AWS/K8s),Full-Time,1912000.0,2595000.0
+0.5,ML Engineer,High School / Diploma,Cloud & DevOps (AWS/K8s),Full-Time,0.0,603800.0
+4.2,Software Developer,MBA,Testing & Automation,Full-Time,942000.0,1328300.0
+9.7,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1457000.0,1775100.0
+15.0,Software Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Remote Full-Time,1899000.0,2621200.0
+3.9,Software Developer,MCA / M.Sc,SQL & Data Analytics,Remote Full-Time,842000.0,1165300.0
+6.2,Software Developer,B.Tech / B.E.,Testing & Automation,Remote Full-Time,0.0,1849100.0
+7.8,UI/UX Designer,B.Sc / BCA,SQL & Data Analytics,Contract,1052000.0,1374300.0
+4.1,Software Developer,B.Sc / BCA,System Design & Microservices,Full-Time,780000.0,1100700.0
+5.0,Frontend Developer,B.Sc / BCA,SQL & Data Analytics,Contract,672000.0,861000.0
+0.3,Data Analyst,M.Tech / M.E.,System Design & Microservices,Internship,0.0,244200.0
+8.9,Software Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1216000.0,1879700.0
+3.7,Data Scientist,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,892000.0,1097100.0
+1.9,QA Engineer,MBA,System Design & Microservices,Full-Time,570000.0,832600.0
+3.9,Data Scientist,B.Tech / B.E.,SQL & Data Analytics,Full-Time,961000.0,1210400.0
+12.0,Backend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,1849000.0,2526400.0
+14.8,DevOps Engineer,B.Sc / BCA,System Design & Microservices,Full-Time,1826000.0,2401700.0
+6.5,Data Scientist,B.Tech / B.E.,React & Node.js,Full-Time,1168000.0,1628900.0
+3.0,UI/UX Designer,M.Tech / M.E.,Python & Machine Learning,Full-Time,,1148500.0
+2.1,Backend Developer,MBA,React & Node.js,Full-Time,669000.0,976000.0
+2.8,QA Engineer,Ph.D.,SQL & Data Analytics,Full-Time,717000.0,1029000.0
+1.8,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,723000.0,941300.0
+2.7,Frontend Developer,MBA,Testing & Automation,Full-Time,626000.0,910400.0
+12.6,Product Manager,B.Tech / B.E.,React & Node.js,Full-Time,2055000.0,3036800.0
+6.0,Backend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,1117000.0,1453600.0
+1.7,QA Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,0.0,777100.0
+1.4,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,546000.0,779100.0
+0.9,Backend Developer,B.Tech / B.E.,Java & Spring Boot,Contract,0.0,665100.0
+2.1,Full Stack Developer,M.Tech / M.E.,Testing & Automation,Remote Full-Time,709000.0,964500.0
+7.0,Backend Developer,MCA / M.Sc,UI/UX & Figma,Full-Time,1156000.0,1660300.0
+4.9,Software Developer,High School / Diploma,Cloud & DevOps (AWS/K8s),Contract,684000.0,779500.0
+1.8,Software Developer,MCA / M.Sc,Testing & Automation,Full-Time,0.0,921100.0
+2.3,ML Engineer,High School / Diploma,React & Node.js,Full-Time,568000.0,745900.0
+5.6,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,964000.0,1391800.0
+2.2,Cloud Architect,B.Sc / BCA,UI/UX & Figma,Full-Time,0.0,1089300.0
+2.9,ML Engineer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,1082000.0,1446200.0
+12.1,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1501000.0,2259800.0
+3.0,Data Scientist,MCA / M.Sc,Testing & Automation,Full-Time,892000.0,1195400.0
+0.9,Backend Developer,MCA / M.Sc,System Design & Microservices,Internship,0.0,303900.0
+3.8,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,940000.0,1207000.0
+1.8,Backend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,571000.0,780800.0
+7.8,Frontend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1893500.0
+5.3,UI/UX Designer,,UI/UX & Figma,Full-Time,917000.0,1269900.0
+3.4,QA Engineer,B.Sc / BCA,React & Node.js,Full-Time,523000.0,822700.0
+11.7,Full Stack Developer,M.Tech / M.E.,Testing & Automation,Full-Time,1743000.0,2347800.0
+3.6,Software Developer,B.Sc / BCA,React & Node.js,Full-Time,0.0,1037100.0
+2.0,DevOps Engineer,M.Tech / M.E.,UI/UX & Figma,Contract,718000.0,1036200.0
+2.0,ML Engineer,M.Tech / M.E.,Testing & Automation,Remote Full-Time,852000.0,1258000.0
+5.9,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,1620700.0
+5.1,Backend Developer,M.Tech / M.E.,React & Node.js,Full-Time,1083000.0,1557400.0
+13.4,Data Analyst,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,1472000.0,2345400.0
+3.1,Data Scientist,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,954000.0,953700.0
+19.9,Software Developer,B.Sc / BCA,React & Node.js,Contract,2032000.0,2624400.0
+2.5,Data Scientist,MBA,System Design & Microservices,Full-Time,0.0,1234000.0
+1.5,UI/UX Designer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,463000.0,725000.0
+2.2,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,703000.0,975100.0
+4.8,Full Stack Developer,High School / Diploma,UI/UX & Figma,Full-Time,634000.0,969300.0
+9.8,QA Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1233000.0,2000900.0
+5.2,Backend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,995000.0,1280700.0
+2.6,Cloud Architect,M.Tech / M.E.,Java & Spring Boot,Full-Time,1092000.0,1435200.0
+2.4,UI/UX Designer,B.Tech / B.E.,Python & Machine Learning,Full-Time,590000.0,812800.0
+5.2,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,1037000.0,1588800.0
+8.8,ML Engineer,M.Tech / M.E.,Java & Spring Boot,Contract,1506000.0,1664000.0
+4.1,Backend Developer,B.Tech / B.E.,React & Node.js,Full-Time,802000.0,1101500.0
+3.4,DevOps Engineer,M.Tech / M.E.,React & Node.js,Full-Time,0.0,1442200.0
+4.1,Backend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,800000.0,1233400.0
+1.8,Full Stack Developer,MCA / M.Sc,React & Node.js,Full-Time,660000.0,898400.0
+1.9,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1083900.0
+5.6,QA Engineer,B.Sc / BCA,Python & Machine Learning,Full-Time,867000.0,1118500.0
+3.6,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,808000.0,1203800.0
+5.4,ML Engineer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1672300.0
+4.0,Backend Developer,M.Tech / M.E.,Testing & Automation,Full-Time,933000.0,1252700.0
+5.7,QA Engineer,B.Tech / B.E.,Java & Spring Boot,Full-Time,885000.0,1236600.0
+4.5,Frontend Developer,MCA / M.Sc,React & Node.js,Remote Full-Time,0.0,1106900.0
+3.8,QA Engineer,B.Sc / BCA,Java & Spring Boot,Remote Full-Time,608000.0,874800.0
+3.6,Frontend Developer,M.Tech / M.E.,SQL & Data Analytics,Remote Full-Time,867000.0,1036500.0
+0.6,ML Engineer,B.Sc / BCA,System Design & Microservices,Contract,0.0,694200.0
+1.6,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,0.0,826200.0
+3.4,QA Engineer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,637000.0,933200.0
+1.0,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,586000.0,696300.0
+4.6,ML Engineer,B.Tech / B.E.,System Design & Microservices,Full-Time,996000.0,1481500.0
+1.7,DevOps Engineer,B.Sc / BCA,SQL & Data Analytics,Full-Time,0.0,829100.0
+5.0,Full Stack Developer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,982000.0,1268800.0
+6.5,Full Stack Developer,MBA,SQL & Data Analytics,Full-Time,1373000.0,1863200.0
+9.5,Data Scientist,High School / Diploma,Python & Machine Learning,Full-Time,1057000.0,1466100.0
+4.6,QA Engineer,M.Tech / M.E.,Python & Machine Learning,Full-Time,823000.0,1255800.0
+1.2,Cloud Architect,B.Sc / BCA,System Design & Microservices,Full-Time,755000.0,1098100.0
+3.2,Data Analyst,MCA / M.Sc,Testing & Automation,Remote Full-Time,0.0,988000.0
+2.9,UI/UX Designer,B.Tech / B.E.,Testing & Automation,Full-Time,569000.0,893000.0
+2.2,Product Manager,B.Tech / B.E.,SQL & Data Analytics,Full-Time,772000.0,1110700.0
+2.5,Software Developer,MBA,Python & Machine Learning,Full-Time,754000.0,1062900.0
+3.8,Full Stack Developer,Ph.D.,Cloud & DevOps (AWS/K8s),Full-Time,1125000.0,1590800.0
+2.4,Software Developer,MCA / M.Sc,System Design & Microservices,Contract,641000.0,912700.0
+7.5,DevOps Engineer,MBA,UI/UX & Figma,Remote Full-Time,0.0,2363600.0
+3.3,Data Analyst,MCA / M.Sc,SQL & Data Analytics,Full-Time,686000.0,986200.0
+0.9,Product Manager,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1021600.0
+1.2,Data Analyst,B.Sc / BCA,Java & Spring Boot,Full-Time,459000.0,644200.0
+8.7,Cloud Architect,MBA,Python & Machine Learning,Full-Time,2025000.0,2757600.0
+9.1,Software Developer,High School / Diploma,Cloud & DevOps (AWS/K8s),Full-Time,1031000.0,1289500.0
+4.3,Data Scientist,M.Tech / M.E.,React & Node.js,Contract,1144000.0,1305600.0
+4.3,Software Developer,B.Tech / B.E.,Testing & Automation,Remote Full-Time,720000.0,1115200.0
+4.5,ML Engineer,B.Sc / BCA,Python & Machine Learning,Full-Time,819000.0,1229600.0
+7.7,Software Developer,MCA / M.Sc,Python & Machine Learning,Full-Time,1225000.0,1749400.0
+4.5,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,1247900.0
+6.9,Software Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,1176000.0,1410100.0
+6.1,Software Developer,B.Sc / BCA,Java & Spring Boot,Full-Time,818000.0,1353000.0
+3.9,Frontend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,707000.0,993600.0
+7.3,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,1678300.0
+4.9,Data Scientist,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1596100.0
+5.2,Cloud Architect,M.Tech / M.E.,Java & Spring Boot,Full-Time,1406000.0,1798100.0
+5.9,Software Developer,MBA,UI/UX & Figma,Full-Time,0.0,1860900.0
+4.7,Product Manager,MBA,React & Node.js,Contract,1386000.0,1693900.0
+6.7,DevOps Engineer,MBA,React & Node.js,Full-Time,1335000.0,2088200.0
+2.0,Data Scientist,B.Tech / B.E.,React & Node.js,Remote Full-Time,782000.0,1041900.0
+1.9,Backend Developer,B.Sc / BCA,System Design & Microservices,Full-Time,595000.0,787400.0
+22.0,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,2611000.0,3254200.0
+6.1,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1186000.0,1513300.0
+3.0,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,802000.0,1023500.0
+5.6,ML Engineer,M.Tech / M.E.,Java & Spring Boot,Full-Time,1155000.0,1836200.0
+7.9,DevOps Engineer,MCA / M.Sc,React & Node.js,Full-Time,1459000.0,1915300.0
+3.4,Data Scientist,B.Tech / B.E.,System Design & Microservices,Full-Time,943000.0,1255300.0
+3.7,Full Stack Developer,M.Tech / M.E.,React & Node.js,Contract,880000.0,1462400.0
+5.4,Frontend Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,959000.0,1488700.0
+1.1,Software Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,587000.0,733300.0
+0.5,Full Stack Developer,B.Tech / B.E.,React & Node.js,Internship,0.0,268500.0
+6.4,Frontend Developer,B.Tech / B.E.,React & Node.js,Remote Full-Time,0.0,1589200.0
+1.1,Frontend Developer,M.Tech / M.E.,Testing & Automation,Remote Full-Time,510000.0,770600.0
+6.0,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,1004000.0,1435300.0
+5.7,Cloud Architect,MBA,Java & Spring Boot,Contract,1466000.0,1871500.0
+6.9,Frontend Developer,MBA,SQL & Data Analytics,Remote Full-Time,0.0,1984600.0
+7.1,Product Manager,B.Tech / B.E.,Java & Spring Boot,Remote Full-Time,1375000.0,1941700.0
+14.3,UI/UX Designer,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,2727800.0
+12.1,Software Developer,B.Sc / BCA,UI/UX & Figma,Full-Time,0.0,2325000.0
+5.0,Software Developer,MCA / M.Sc,System Design & Microservices,Remote Full-Time,0.0,1411200.0
+6.1,Frontend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,867000.0,1385700.0
+4.1,QA Engineer,B.Sc / BCA,SQL & Data Analytics,Full-Time,648000.0,911100.0
+2.8,Frontend Developer,Ph.D.,React & Node.js,Full-Time,0.0,1200900.0
+4.5,Data Scientist,MBA,React & Node.js,Full-Time,1068000.0,1636100.0
+2.5,Full Stack Developer,B.Tech / B.E.,React & Node.js,Full-Time,642000.0,896800.0
+1.2,Full Stack Developer,,Python & Machine Learning,Full-Time,677000.0,916500.0
+9.2,Backend Developer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,1616000.0,2259000.0
+0.5,Data Scientist,MCA / M.Sc,UI/UX & Figma,Internship,0.0,268300.0
+10.1,ML Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,2540200.0
+3.8,Backend Developer,B.Tech / B.E.,React & Node.js,Full-Time,746000.0,1307900.0
+5.4,Frontend Developer,MCA / M.Sc,UI/UX & Figma,Full-Time,984000.0,1349700.0
+1.3,Software Developer,Ph.D.,Java & Spring Boot,Full-Time,726000.0,1051000.0
+3.7,ML Engineer,MBA,Java & Spring Boot,Full-Time,1088000.0,1546100.0
+6.3,Data Analyst,MCA / M.Sc,SQL & Data Analytics,Remote Full-Time,983000.0,1654300.0
+7.9,UI/UX Designer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1692800.0
+6.6,ML Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1257000.0,1773500.0
+13.5,Full Stack Developer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,,2703800.0
+2.7,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,684000.0,975200.0
+2.0,Data Analyst,B.Tech / B.E.,Python & Machine Learning,Full-Time,543000.0,871000.0
+2.6,Frontend Developer,MBA,UI/UX & Figma,Full-Time,702000.0,1024000.0
+2.2,Software Developer,M.Tech / M.E.,System Design & Microservices,Full-Time,0.0,1073100.0
+2.4,Frontend Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,776000.0,880200.0
+1.5,UI/UX Designer,B.Sc / BCA,Testing & Automation,Full-Time,384000.0,616200.0
+1.8,Software Developer,B.Sc / BCA,SQL & Data Analytics,Full-Time,511000.0,715700.0
+2.7,DevOps Engineer,B.Tech / B.E.,Java & Spring Boot,Full-Time,821000.0,1077300.0
+1.5,Data Analyst,B.Tech / B.E.,Python & Machine Learning,Full-Time,542000.0,783100.0
+5.7,ML Engineer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Remote Full-Time,1141000.0,1423200.0
+2.8,QA Engineer,M.Tech / M.E.,Java & Spring Boot,Remote Full-Time,678000.0,1016900.0
+5.4,ML Engineer,MBA,UI/UX & Figma,Full-Time,1303000.0,1812300.0
+1.4,DevOps Engineer,MBA,Java & Spring Boot,Full-Time,674000.0,901700.0
+,Software Developer,B.Tech / B.E.,React & Node.js,Internship,488000.0,383000.0
+0.9,Software Developer,MBA,UI/UX & Figma,Full-Time,0.0,535300.0
+13.6,Backend Developer,M.Tech / M.E.,UI/UX & Figma,Full-Time,1929000.0,3008400.0
+6.4,ML Engineer,B.Sc / BCA,UI/UX & Figma,Full-Time,1161000.0,1317600.0
+1.0,Cloud Architect,M.Tech / M.E.,Testing & Automation,Full-Time,946000.0,951400.0
+4.3,UI/UX Designer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Remote Full-Time,811000.0,1216700.0
+3.7,ML Engineer,M.Tech / M.E.,React & Node.js,Full-Time,1053000.0,1332500.0
+5.6,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,996000.0,1375900.0
+11.1,Software Developer,MCA / M.Sc,System Design & Microservices,Remote Full-Time,1727000.0,2591200.0
+5.1,Software Developer,MBA,Java & Spring Boot,Full-Time,1057000.0,1473200.0
+5.0,Full Stack Developer,MBA,System Design & Microservices,Full-Time,1057000.0,1890700.0
+3.6,Software Developer,M.Tech / M.E.,Testing & Automation,Contract,823000.0,1106100.0
+4.8,DevOps Engineer,MCA / M.Sc,SQL & Data Analytics,Full-Time,1039000.0,1498100.0
+3.3,Software Developer,B.Sc / BCA,React & Node.js,Full-Time,648000.0,952300.0
+6.7,DevOps Engineer,MBA,React & Node.js,Full-Time,0.0,2011700.0
+5.4,Product Manager,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1306000.0,1677700.0
+,Software Developer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,0.0,3320800.0
+4.0,Data Scientist,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,1486600.0
+5.4,Backend Developer,MCA / M.Sc,System Design & Microservices,Full-Time,1125000.0,1422000.0
+12.6,Data Analyst,B.Sc / BCA,UI/UX & Figma,Full-Time,1524000.0,2019200.0
+0.2,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,240700.0
+5.7,Cloud Architect,MCA / M.Sc,React & Node.js,Full-Time,1213000.0,1615600.0
+2.8,Full Stack Developer,MCA / M.Sc,Testing & Automation,Full-Time,710000.0,980700.0
+5.8,ML Engineer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1644100.0
+6.1,Frontend Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,1171000.0,1493200.0
+2.3,Backend Developer,B.Sc / BCA,React & Node.js,Full-Time,568000.0,873300.0
+8.1,Software Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1112000.0,1593300.0
+7.2,Data Scientist,M.Tech / M.E.,Testing & Automation,Contract,1495000.0,1965200.0
+0.9,QA Engineer,M.Tech / M.E.,Python & Machine Learning,Full-Time,0.0,740300.0
+4.9,Software Developer,B.Sc / BCA,UI/UX & Figma,Remote Full-Time,0.0,1162000.0
+9.1,QA Engineer,B.Sc / BCA,System Design & Microservices,Remote Full-Time,1212000.0,1965800.0
+3.6,Full Stack Developer,B.Sc / BCA,Testing & Automation,Contract,0.0,1027000.0
+3.6,Frontend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,0.0,1045000.0
+0.5,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,300600.0
+4.5,Data Analyst,M.Tech / M.E.,UI/UX & Figma,Full-Time,0.0,1402700.0
+6.2,QA Engineer,MCA / M.Sc,Java & Spring Boot,Full-Time,897000.0,1533200.0
+1.5,Backend Developer,B.Sc / BCA,React & Node.js,Contract,0.0,695200.0
+2.5,Data Scientist,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,975600.0
+5.1,Software Developer,B.Sc / BCA,System Design & Microservices,Full-Time,790000.0,1220100.0
+8.5,Data Scientist,Ph.D.,UI/UX & Figma,Full-Time,1587000.0,2340400.0
+2.0,QA Engineer,M.Tech / M.E.,System Design & Microservices,Full-Time,667000.0,1012300.0
+2.2,Backend Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,825000.0,1091100.0
+,Full Stack Developer,MCA / M.Sc,Java & Spring Boot,Contract,0.0,1398600.0
+4.1,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,845000.0,1091200.0
+7.9,Frontend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,2097100.0
+1.2,DevOps Engineer,B.Tech / B.E.,Java & Spring Boot,Full-Time,669000.0,798700.0
+3.7,Software Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,1051200.0
+8.4,Data Scientist,MBA,Python & Machine Learning,Remote Full-Time,1683000.0,2171900.0
+1.3,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,592000.0,882900.0
+3.4,Cloud Architect,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,1151000.0,1481500.0
+1.3,Software Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,742000.0
+3.2,Product Manager,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,999000.0,1294100.0
+3.6,Software Developer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,812000.0,1305000.0
+6.7,Frontend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,997000.0,1524100.0
+,Backend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,655800.0
+5.5,Backend Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,924000.0,1218800.0
+1.4,DevOps Engineer,B.Sc / BCA,SQL & Data Analytics,Full-Time,597000.0,753200.0
+2.4,Backend Developer,MBA,Python & Machine Learning,Remote Full-Time,815000.0,1238700.0
+3.5,Software Developer,MCA / M.Sc,System Design & Microservices,Full-Time,736000.0,1075700.0
+14.1,Data Scientist,High School / Diploma,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1977900.0
+6.0,Software Developer,M.Tech / M.E.,System Design & Microservices,Full-Time,1075000.0,1735100.0
+1.8,QA Engineer,MCA / M.Sc,React & Node.js,Full-Time,532000.0,746200.0
+3.0,Backend Developer,Ph.D.,UI/UX & Figma,Remote Full-Time,889000.0,1182700.0
+3.7,Backend Developer,MCA / M.Sc,Java & Spring Boot,Full-Time,0.0,1121500.0
+0.2,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,323400.0
+6.8,Full Stack Developer,MBA,SQL & Data Analytics,Full-Time,0.0,1693600.0
+1.5,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,621000.0,783800.0
+7.5,Software Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,1337000.0,2067600.0
+3.8,ML Engineer,B.Tech / B.E.,System Design & Microservices,Full-Time,1074000.0,1478800.0
+2.3,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,713000.0,844000.0
+2.3,Data Analyst,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1036800.0
+5.0,Backend Developer,MBA,Testing & Automation,Remote Full-Time,1045000.0,1716000.0
+4.4,QA Engineer,B.Tech / B.E.,Java & Spring Boot,Full-Time,705000.0,1044200.0
+4.0,DevOps Engineer,M.Tech / M.E.,Java & Spring Boot,Full-Time,0.0,1320800.0
+2.8,Software Developer,B.Tech / B.E.,Java & Spring Boot,Remote Full-Time,740000.0,957900.0
+5.1,Full Stack Developer,MBA,Java & Spring Boot,Full-Time,1040000.0,1389500.0
+1.7,Data Analyst,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Contract,0.0,807500.0
+5.8,Software Developer,,UI/UX & Figma,Full-Time,888000.0,1673000.0
+3.9,QA Engineer,B.Tech / B.E.,System Design & Microservices,Full-Time,791000.0,1004800.0
+1.4,ML Engineer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,793000.0,1090000.0
+1.6,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,773000.0,991100.0
+8.2,DevOps Engineer,MBA,System Design & Microservices,Full-Time,1568000.0,2000900.0
+9.4,DevOps Engineer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1578000.0,1997300.0
+1.3,Frontend Developer,MCA / M.Sc,Java & Spring Boot,Remote Full-Time,0.0,955700.0
+3.1,Software Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,808000.0,972200.0
+1.3,QA Engineer,M.Tech / M.E.,Python & Machine Learning,Contract,0.0,783800.0
+1.9,DevOps Engineer,B.Sc / BCA,UI/UX & Figma,Full-Time,535000.0,881800.0
+11.3,Product Manager,B.Tech / B.E.,Java & Spring Boot,Full-Time,0.0,2466900.0
+13.1,Data Analyst,B.Sc / BCA,React & Node.js,Full-Time,1553000.0,2310100.0
+15.0,Data Analyst,M.Tech / M.E.,React & Node.js,Full-Time,2020000.0,3017100.0
+3.2,Data Analyst,M.Tech / M.E.,Testing & Automation,Full-Time,,977600.0
+4.1,Software Developer,MBA,React & Node.js,Full-Time,928000.0,1177000.0
+0.4,ML Engineer,B.Tech / B.E.,UI/UX & Figma,Internship,0.0,249100.0
+7.5,Data Scientist,MCA / M.Sc,SQL & Data Analytics,Contract,1360000.0,1783200.0
+1.0,Cloud Architect,MCA / M.Sc,SQL & Data Analytics,Internship,0.0,419900.0
+4.2,QA Engineer,B.Tech / B.E.,System Design & Microservices,Full-Time,801000.0,1020200.0
+0.3,Frontend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,226800.0
+11.2,Software Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,0.0,2849700.0
+6.5,ML Engineer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,2064300.0
+3.0,Frontend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,607000.0,825600.0
+5.2,Data Scientist,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,995000.0,1347500.0
+4.8,ML Engineer,M.Tech / M.E.,System Design & Microservices,Remote Full-Time,1104000.0,1485900.0
+4.1,Software Developer,High School / Diploma,Testing & Automation,Full-Time,616000.0,908200.0
+4.1,Data Scientist,MBA,Testing & Automation,Full-Time,1054000.0,1430200.0
+0.6,ML Engineer,M.Tech / M.E.,Testing & Automation,Full-Time,0.0,997800.0
+20.5,Data Analyst,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,2318000.0,3202400.0
+2.5,QA Engineer,MCA / M.Sc,Python & Machine Learning,Full-Time,569000.0,871000.0
+7.1,Software Developer,MBA,UI/UX & Figma,Full-Time,1271000.0,1967300.0
+3.4,Frontend Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1039200.0
+3.6,Data Scientist,B.Sc / BCA,Testing & Automation,Full-Time,0.0,1171900.0
+4.2,Cloud Architect,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,1280000.0,1685200.0
+4.5,Full Stack Developer,High School / Diploma,UI/UX & Figma,Full-Time,707000.0,983200.0
+9.6,Software Developer,Ph.D.,Java & Spring Boot,Full-Time,1850000.0,2809400.0
+3.0,Software Developer,B.Sc / BCA,Python & Machine Learning,Full-Time,628000.0,843500.0
+,UI/UX Designer,B.Tech / B.E.,UI/UX & Figma,Full-Time,970000.0,1477300.0
+9.4,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1661000.0,2362700.0
+6.6,Full Stack Developer,Ph.D.,Python & Machine Learning,Full-Time,1401000.0,1625500.0
+4.1,Data Scientist,B.Sc / BCA,SQL & Data Analytics,Remote Full-Time,818000.0,1102100.0
+1.7,Backend Developer,MCA / M.Sc,System Design & Microservices,Remote Full-Time,653000.0,909900.0
+5.4,ML Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1188000.0,1581300.0
+0.4,DevOps Engineer,B.Sc / BCA,System Design & Microservices,Internship,0.0,228900.0
+4.4,Data Scientist,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1492400.0
+2.2,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,981500.0
+13.9,Data Scientist,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1918000.0,2762300.0
+2.0,ML Engineer,Ph.D.,Python & Machine Learning,Full-Time,998000.0,1520300.0
+6.3,Product Manager,B.Tech / B.E.,System Design & Microservices,Full-Time,1293000.0,1522500.0
+1.7,Software Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,843400.0
+1.7,Software Developer,MCA / M.Sc,Testing & Automation,Full-Time,567000.0,699300.0
+1.8,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,991400.0
+4.9,UI/UX Designer,MBA,System Design & Microservices,Full-Time,964000.0,1426900.0
+8.9,Frontend Developer,B.Sc / BCA,Python & Machine Learning,Full-Time,,1381900.0
+4.0,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,891000.0,1162400.0
+1.3,ML Engineer,M.Tech / M.E.,Python & Machine Learning,Full-Time,789000.0,1038200.0
+4.2,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,846000.0,1264000.0
+1.5,ML Engineer,B.Tech / B.E.,React & Node.js,Full-Time,735000.0,925800.0
+4.1,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,779000.0,1041000.0
+2.3,Data Scientist,Ph.D.,Cloud & DevOps (AWS/K8s),Remote Full-Time,1042000.0,1377500.0
+0.8,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,804100.0
+5.5,Data Analyst,B.Tech / B.E.,SQL & Data Analytics,Full-Time,941000.0,1427600.0
+0.6,Software Developer,M.Tech / M.E.,SQL & Data Analytics,Internship,0.0,268100.0
+8.7,Product Manager,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,1606000.0,2319300.0
+2.8,Frontend Developer,MBA,UI/UX & Figma,Full-Time,757000.0,1129500.0
+9.1,DevOps Engineer,MBA,SQL & Data Analytics,Full-Time,1781000.0,2170900.0
+4.3,Software Developer,Ph.D.,SQL & Data Analytics,Full-Time,0.0,1740100.0
+7.1,Software Developer,High School / Diploma,Python & Machine Learning,Full-Time,958000.0,1377900.0
+3.4,Frontend Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,626000.0,1063900.0
+6.0,Software Developer,M.Tech / M.E.,React & Node.js,Full-Time,1169000.0,1605700.0
+1.0,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Internship,536000.0,439700.0
+2.9,Full Stack Developer,M.Tech / M.E.,Testing & Automation,Full-Time,779000.0,1082600.0
+1.8,Cloud Architect,MCA / M.Sc,Java & Spring Boot,Full-Time,880000.0,1160900.0
+4.6,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1320000.0
+2.2,Frontend Developer,MCA / M.Sc,Testing & Automation,Remote Full-Time,588000.0,792800.0
+15.1,Cloud Architect,M.Tech / M.E.,Testing & Automation,Full-Time,2499000.0,2958700.0
+8.5,Data Scientist,B.Sc / BCA,System Design & Microservices,Full-Time,1148000.0,1551800.0
+4.7,Data Scientist,MCA / M.Sc,Python & Machine Learning,Full-Time,1148000.0,1382900.0
+2.8,Software Developer,MBA,SQL & Data Analytics,Full-Time,730000.0,1140000.0
+13.1,Full Stack Developer,MCA / M.Sc,Testing & Automation,Full-Time,1753000.0,2478300.0
+12.3,Full Stack Developer,MCA / M.Sc,Java & Spring Boot,Full-Time,1617000.0,2876200.0
+5.0,Data Scientist,B.Tech / B.E.,Python & Machine Learning,Full-Time,1079000.0,1701600.0
+11.6,Software Developer,B.Tech / B.E.,System Design & Microservices,Contract,1659000.0,2380300.0
+1.5,Data Analyst,High School / Diploma,Java & Spring Boot,Full-Time,390000.0,501700.0
+5.9,UI/UX Designer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,,1166200.0
+3.3,Backend Developer,B.Sc / BCA,SQL & Data Analytics,Full-Time,616000.0,985400.0
+2.2,QA Engineer,MCA / M.Sc,System Design & Microservices,Remote Full-Time,561000.0,857600.0
+0.6,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,260300.0
+4.5,Data Scientist,MCA / M.Sc,Python & Machine Learning,Full-Time,944000.0,1253100.0
+9.0,Frontend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,1158000.0,1869000.0
+12.5,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1687000.0,2633700.0
+8.6,Data Analyst,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1254000.0,1847800.0
+5.0,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,914000.0,1249900.0
+5.4,Software Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,1022000.0,1482000.0
+4.2,Backend Developer,MBA,UI/UX & Figma,Full-Time,867000.0,1158400.0
+3.8,Data Scientist,M.Tech / M.E.,Java & Spring Boot,Remote Full-Time,0.0,1543000.0
+5.7,DevOps Engineer,B.Sc / BCA,System Design & Microservices,Full-Time,914000.0,1335600.0
+3.9,Product Manager,MCA / M.Sc,Python & Machine Learning,Remote Full-Time,1109000.0,1545300.0
+6.1,Full Stack Developer,B.Sc / BCA,Python & Machine Learning,Contract,878000.0,1221000.0
+3.3,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,729000.0,939800.0
+3.7,DevOps Engineer,B.Tech / B.E.,UI/UX & Figma,Full-Time,835000.0,1191400.0
+4.7,Data Scientist,B.Tech / B.E.,Testing & Automation,Full-Time,983000.0,1338300.0
+5.4,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,888000.0,1266000.0
+3.3,Product Manager,B.Tech / B.E.,Python & Machine Learning,Full-Time,1027000.0,1281200.0
+3.1,QA Engineer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,665000.0,961300.0
+,QA Engineer,B.Tech / B.E.,Python & Machine Learning,Contract,450000.0,689300.0
+7.1,Full Stack Developer,MBA,UI/UX & Figma,Full-Time,0.0,2214800.0
+2.5,Software Developer,B.Tech / B.E.,Testing & Automation,Remote Full-Time,0.0,903800.0
+1.0,Full Stack Developer,B.Tech / B.E.,React & Node.js,Remote Full-Time,618000.0,799100.0
+3.7,Software Developer,,System Design & Microservices,Full-Time,881000.0,1409100.0
+2.5,Cloud Architect,B.Tech / B.E.,SQL & Data Analytics,Full-Time,917000.0,1274500.0
+5.8,DevOps Engineer,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,1772000.0
+1.9,ML Engineer,B.Sc / BCA,Testing & Automation,Contract,0.0,808000.0
+2.4,UI/UX Designer,MBA,System Design & Microservices,Full-Time,658000.0,1000300.0
+6.5,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,1174000.0,1435500.0
+15.3,Data Analyst,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,2160000.0,2493300.0
+3.2,Software Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,818000.0,1177300.0
+5.2,UI/UX Designer,B.Tech / B.E.,React & Node.js,Full-Time,911000.0,1187400.0
+4.2,Software Developer,MBA,Testing & Automation,Full-Time,972000.0,1259800.0
+11.7,ML Engineer,High School / Diploma,Python & Machine Learning,Remote Full-Time,1277000.0,1882900.0
+1.6,Data Scientist,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,677000.0,846400.0
+4.5,ML Engineer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,0.0,1712100.0
+2.9,Frontend Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,726000.0,885800.0
+3.3,Backend Developer,Ph.D.,SQL & Data Analytics,Full-Time,857000.0,1147600.0
+3.3,Data Analyst,B.Tech / B.E.,SQL & Data Analytics,Full-Time,598000.0,891400.0
+3.1,Frontend Developer,MCA / M.Sc,Testing & Automation,Contract,631000.0,881300.0
+1.7,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Contract,524000.0,722300.0
+0.7,UI/UX Designer,B.Sc / BCA,Java & Spring Boot,Internship,0.0,190800.0
+0.9,Software Developer,High School / Diploma,React & Node.js,Internship,0.0,171000.0
+0.3,DevOps Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,705800.0
+,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,265700.0
+2.7,QA Engineer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,568000.0,776800.0
+2.3,Product Manager,M.Tech / M.E.,System Design & Microservices,Full-Time,0.0,1449600.0
+5.0,ML Engineer,B.Tech / B.E.,React & Node.js,Contract,1024000.0,1539600.0
+1.9,Software Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Contract,486000.0,689900.0
+1.7,ML Engineer,MBA,System Design & Microservices,Full-Time,0.0,1248000.0
+1.7,Full Stack Developer,High School / Diploma,SQL & Data Analytics,Full-Time,434000.0,589300.0
+5.5,Backend Developer,MCA / M.Sc,System Design & Microservices,Full-Time,1061000.0,1536500.0
+7.3,Software Developer,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,1241000.0,1595700.0
+8.1,Data Analyst,Ph.D.,React & Node.js,Full-Time,1448000.0,2078700.0
+1.3,Product Manager,Ph.D.,Java & Spring Boot,Full-Time,968000.0,1299100.0
+0.8,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Remote Full-Time,0.0,791600.0
+2.4,Data Scientist,B.Tech / B.E.,Python & Machine Learning,Full-Time,725000.0,1063600.0
+8.1,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1245000.0,1867000.0
+2.8,Backend Developer,High School / Diploma,Java & Spring Boot,Remote Full-Time,574000.0,761900.0
+11.3,Full Stack Developer,M.Tech / M.E.,Testing & Automation,Full-Time,0.0,2647900.0
+3.2,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,852000.0,1181900.0
+5.2,Data Analyst,B.Tech / B.E.,SQL & Data Analytics,Full-Time,910000.0,1205400.0
+5.7,QA Engineer,B.Tech / B.E.,UI/UX & Figma,Full-Time,931000.0,1297900.0
+6.3,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,982000.0,1457000.0
+4.2,ML Engineer,B.Sc / BCA,Testing & Automation,Remote Full-Time,0.0,1377000.0
+0.7,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,256400.0
+4.7,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,881000.0,1320900.0
+1.1,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Full-Time,490000.0,630900.0
+3.1,Cloud Architect,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,976000.0,1324600.0
+7.1,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,1176000.0,1617500.0
+8.4,Data Scientist,B.Tech / B.E.,System Design & Microservices,Full-Time,1364000.0,2124900.0
+5.1,Frontend Developer,Ph.D.,Cloud & DevOps (AWS/K8s),Remote Full-Time,0.0,2015000.0
+10.2,ML Engineer,M.Tech / M.E.,System Design & Microservices,Full-Time,2010000.0,2765800.0
+1.7,Data Analyst,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,546000.0,754900.0
+3.9,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,788000.0,1035000.0
+1.4,Frontend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,840100.0
+0.7,Software Developer,MCA / M.Sc,System Design & Microservices,Full-Time,0.0,797600.0
+0.9,Backend Developer,High School / Diploma,Python & Machine Learning,Internship,0.0,218500.0
+8.0,Frontend Developer,MCA / M.Sc,React & Node.js,Full-Time,1218000.0,1452900.0
+4.6,Data Scientist,B.Sc / BCA,UI/UX & Figma,Full-Time,834000.0,1297200.0
+2.4,Data Scientist,M.Tech / M.E.,Testing & Automation,Full-Time,812000.0,1155600.0
+11.7,Software Developer,MBA,React & Node.js,Full-Time,1821000.0,2455500.0
+1.9,Full Stack Developer,High School / Diploma,Cloud & DevOps (AWS/K8s),Contract,482000.0,557100.0
+0.3,Frontend Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,563300.0
+4.9,Frontend Developer,MBA,Java & Spring Boot,Full-Time,948000.0,1359200.0
+4.7,Cloud Architect,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,1135000.0,1670200.0
+9.4,Software Developer,M.Tech / M.E.,React & Node.js,Full-Time,1643000.0,2019300.0
+5.5,Software Developer,M.Tech / M.E.,System Design & Microservices,Full-Time,1227000.0,1731300.0
+3.3,Product Manager,M.Tech / M.E.,Testing & Automation,Full-Time,1153000.0,1411600.0
+6.6,Software Developer,MBA,SQL & Data Analytics,Contract,1132000.0,1455500.0
+0.6,QA Engineer,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,218400.0
+2.0,Cloud Architect,M.Tech / M.E.,Java & Spring Boot,Remote Full-Time,1046000.0,1532100.0
+8.2,ML Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1303000.0,2035300.0
+14.6,Full Stack Developer,M.Tech / M.E.,React & Node.js,Full-Time,2241000.0,3062100.0
+4.3,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,1352300.0
+5.7,Full Stack Developer,MBA,UI/UX & Figma,Full-Time,1288000.0,1593800.0
+4.3,ML Engineer,MBA,Java & Spring Boot,Full-Time,1182000.0,1421500.0
+3.8,Data Analyst,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Contract,0.0,1224700.0
+4.3,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,844000.0,1284100.0
+11.1,Product Manager,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,2790700.0
+3.0,Software Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,912100.0
+3.7,Software Developer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,890000.0,1337200.0
+1.6,ML Engineer,High School / Diploma,Python & Machine Learning,Full-Time,601000.0,741800.0
+4.7,ML Engineer,B.Sc / BCA,System Design & Microservices,Full-Time,914000.0,1114600.0
+2.3,Frontend Developer,MBA,Testing & Automation,Full-Time,633000.0,992400.0
+2.8,Cloud Architect,M.Tech / M.E.,UI/UX & Figma,Full-Time,1083000.0,1356100.0
+6.5,Backend Developer,B.Tech / B.E.,React & Node.js,Full-Time,1107000.0,1556600.0
+0.9,Data Analyst,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,0.0,566500.0
+0.9,Frontend Developer,B.Tech / B.E.,Testing & Automation,Internship,,206500.0
+6.6,Frontend Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,1170000.0,1524100.0
+0.7,Data Scientist,B.Tech / B.E.,System Design & Microservices,Internship,0.0,287900.0
+4.3,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Contract,762000.0,1022300.0
+19.2,Cloud Architect,MCA / M.Sc,React & Node.js,Contract,2540000.0,3514800.0
+9.5,Frontend Developer,High School / Diploma,Java & Spring Boot,Full-Time,1038000.0,1280100.0
+0.9,Product Manager,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,1008700.0
+9.0,Software Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,1585000.0,2250200.0
+7.9,Software Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,0.0,1957300.0
+7.5,UI/UX Designer,MCA / M.Sc,Testing & Automation,Full-Time,0.0,1667400.0
+7.1,Software Developer,MBA,Testing & Automation,Full-Time,1238000.0,1970000.0
+7.7,Software Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1271000.0,1923000.0
+1.9,Software Developer,M.Tech / M.E.,Java & Spring Boot,Remote Full-Time,675000.0,1028700.0
+11.7,Data Analyst,B.Sc / BCA,React & Node.js,Full-Time,1294000.0,1979000.0
+2.4,Full Stack Developer,MCA / M.Sc,Testing & Automation,Remote Full-Time,674000.0,989700.0
+3.1,Frontend Developer,M.Tech / M.E.,Testing & Automation,Full-Time,643000.0,944600.0
+2.8,Backend Developer,MCA / M.Sc,Testing & Automation,Full-Time,655000.0,940900.0
+6.9,Full Stack Developer,Ph.D.,UI/UX & Figma,Full-Time,1283000.0,2027800.0
+6.2,Backend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,1660800.0
+,Frontend Developer,MCA / M.Sc,Python & Machine Learning,Full-Time,603000.0,831500.0
+1.9,ML Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,0.0,1185200.0
+6.3,ML Engineer,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,1225000.0,1742400.0
+5.6,Cloud Architect,B.Tech / B.E.,UI/UX & Figma,Full-Time,1324000.0,1492200.0
+6.1,UI/UX Designer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,1092000.0,1369500.0
+1.3,Data Analyst,B.Tech / B.E.,React & Node.js,Full-Time,499000.0,619900.0
+3.8,Data Analyst,B.Tech / B.E.,React & Node.js,Remote Full-Time,676000.0,952000.0
+1.7,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,778000.0,1067300.0
+4.8,DevOps Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1034000.0,1521700.0
+1.6,ML Engineer,MCA / M.Sc,Java & Spring Boot,Full-Time,760000.0,908500.0
+5.7,Backend Developer,B.Sc / BCA,Java & Spring Boot,Remote Full-Time,912000.0,1508900.0
+3.1,Product Manager,MCA / M.Sc,React & Node.js,Full-Time,0.0,1384000.0
+5.1,DevOps Engineer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Contract,974000.0,1248800.0
+5.7,Software Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,879000.0,1220800.0
+4.9,Frontend Developer,B.Sc / BCA,React & Node.js,Full-Time,,1012000.0
+5.2,Data Scientist,B.Tech / B.E.,Testing & Automation,Full-Time,1038000.0,1563100.0
+3.3,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,750000.0,967800.0
+6.9,Data Analyst,M.Tech / M.E.,Java & Spring Boot,Full-Time,1295000.0,1811800.0
+7.2,Full Stack Developer,MBA,Testing & Automation,Remote Full-Time,1248000.0,1837000.0
+3.5,Software Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,716000.0,930500.0
+0.9,Backend Developer,B.Tech / B.E.,UI/UX & Figma,Internship,0.0,227000.0
+7.9,Software Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,1494900.0
+6.2,Software Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,1239000.0,1642700.0
+2.3,DevOps Engineer,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,1125400.0
+4.0,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,773000.0,1047300.0
+8.0,Data Scientist,M.Tech / M.E.,Testing & Automation,Remote Full-Time,1587000.0,2305700.0
+2.3,Backend Developer,B.Tech / B.E.,Testing & Automation,Remote Full-Time,613000.0,869100.0
+2.9,Data Scientist,MBA,UI/UX & Figma,Full-Time,914000.0,1322300.0
+4.7,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,797000.0,1049700.0
+10.7,Data Scientist,B.Tech / B.E.,React & Node.js,Full-Time,0.0,2737900.0
+10.0,ML Engineer,MCA / M.Sc,System Design & Microservices,Full-Time,1696000.0,2402200.0
+0.7,Full Stack Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Internship,0.0,268100.0
+4.9,Data Scientist,,SQL & Data Analytics,Full-Time,904000.0,1161800.0
+6.7,Frontend Developer,MCA / M.Sc,Python & Machine Learning,Remote Full-Time,987000.0,1521100.0
+9.2,Data Analyst,High School / Diploma,Testing & Automation,Full-Time,0.0,1651000.0
+5.0,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,855000.0,1371400.0
+1.9,Full Stack Developer,MCA / M.Sc,React & Node.js,Full-Time,709000.0,806400.0
+8.6,Data Analyst,B.Tech / B.E.,React & Node.js,Full-Time,1171000.0,1711800.0
+5.6,ML Engineer,MCA / M.Sc,Java & Spring Boot,Full-Time,0.0,1765000.0
+0.2,Software Developer,M.Tech / M.E.,Testing & Automation,Internship,0.0,234100.0
+5.3,Software Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,894000.0,1263600.0
+4.9,Data Analyst,B.Tech / B.E.,UI/UX & Figma,Full-Time,0.0,1229300.0
+0.7,Backend Developer,B.Sc / BCA,Java & Spring Boot,Remote Full-Time,0.0,648900.0
+8.2,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,2017100.0
+1.2,Software Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,0.0,865000.0
+3.2,Software Developer,M.Tech / M.E.,System Design & Microservices,Full-Time,889000.0,1228200.0
+2.8,Software Developer,B.Tech / B.E.,Python & Machine Learning,Contract,674000.0,904900.0
+6.7,DevOps Engineer,MCA / M.Sc,Java & Spring Boot,Full-Time,0.0,1725900.0
+14.3,Full Stack Developer,MCA / M.Sc,UI/UX & Figma,Full-Time,1981000.0,2567200.0
+15.4,Frontend Developer,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,0.0,2902500.0
+10.1,Backend Developer,MCA / M.Sc,UI/UX & Figma,Full-Time,1583000.0,2149500.0
+1.5,ML Engineer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,775000.0,1119500.0
+1.8,Software Developer,MBA,Java & Spring Boot,Contract,624000.0,896300.0
+1.5,QA Engineer,B.Tech / B.E.,React & Node.js,Full-Time,450000.0,617800.0
+4.5,Software Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,944000.0,1314800.0
+,Cloud Architect,Ph.D.,Java & Spring Boot,Remote Full-Time,1343000.0,1635400.0
+2.9,QA Engineer,B.Tech / B.E.,Python & Machine Learning,Contract,643000.0,876200.0
+9.9,Product Manager,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Remote Full-Time,1352000.0,2067000.0
+4.9,Software Developer,MCA / M.Sc,Python & Machine Learning,Full-Time,0.0,1434900.0
+5.1,Cloud Architect,MCA / M.Sc,Java & Spring Boot,Full-Time,1374000.0,1666700.0
+6.3,Frontend Developer,MBA,Python & Machine Learning,Full-Time,1110000.0,1650700.0
+,Full Stack Developer,B.Sc / BCA,Testing & Automation,Contract,481000.0,636000.0
+4.0,Software Developer,B.Tech / B.E.,Testing & Automation,Contract,719000.0,1128100.0
+3.9,Data Analyst,B.Sc / BCA,Testing & Automation,Contract,0.0,805400.0
+4.8,ML Engineer,M.Tech / M.E.,Java & Spring Boot,Remote Full-Time,1089000.0,1568000.0
+2.0,UI/UX Designer,M.Tech / M.E.,Java & Spring Boot,Full-Time,653000.0,844300.0
+1.3,Full Stack Developer,B.Tech / B.E.,React & Node.js,Remote Full-Time,576000.0,839000.0
+2.8,Full Stack Developer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,0.0,1097000.0
+2.7,Product Manager,B.Tech / B.E.,System Design & Microservices,Full-Time,898000.0,1293300.0
+9.9,Software Developer,B.Tech / B.E.,React & Node.js,Remote Full-Time,1307000.0,2082400.0
+3.6,Software Developer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,0.0,1453400.0
+2.3,ML Engineer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,0.0,992800.0
+4.3,Data Analyst,B.Tech / B.E.,Java & Spring Boot,Full-Time,752000.0,1061900.0
+4.4,Software Developer,B.Tech / B.E.,Java & Spring Boot,Contract,0.0,1227100.0
+2.9,Data Analyst,B.Tech / B.E.,React & Node.js,Contract,644000.0,916600.0
+0.0,Full Stack Developer,MBA,System Design & Microservices,Internship,0.0,295500.0
+0.2,UI/UX Designer,M.Tech / M.E.,React & Node.js,Full-Time,0.0,556200.0
+1.0,Data Analyst,High School / Diploma,Cloud & DevOps (AWS/K8s),Full-Time,0.0,611800.0
+9.1,Software Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,1258000.0,2137600.0
+3.5,Cloud Architect,B.Tech / B.E.,System Design & Microservices,Full-Time,1179000.0,1665600.0
+4.0,Software Developer,B.Sc / BCA,React & Node.js,Full-Time,683000.0,1046600.0
+5.0,Full Stack Developer,High School / Diploma,React & Node.js,Full-Time,0.0,1065000.0
+10.5,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1464000.0,1922800.0
+7.3,UI/UX Designer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Contract,1036000.0,1701500.0
+1.5,Frontend Developer,MCA / M.Sc,React & Node.js,Contract,528000.0,777200.0
+3.2,DevOps Engineer,B.Sc / BCA,React & Node.js,Full-Time,740000.0,921300.0
+10.7,Frontend Developer,High School / Diploma,Python & Machine Learning,Full-Time,1203000.0,1552400.0
+4.1,Frontend Developer,MCA / M.Sc,Python & Machine Learning,Full-Time,791000.0,1293600.0
+3.8,ML Engineer,M.Tech / M.E.,Testing & Automation,Full-Time,1024000.0,1399800.0
+0.4,Data Analyst,B.Tech / B.E.,System Design & Microservices,Internship,0.0,238000.0
+4.9,Data Scientist,M.Tech / M.E.,SQL & Data Analytics,Contract,1232000.0,1579100.0
+0.3,Data Scientist,B.Tech / B.E.,SQL & Data Analytics,Internship,0.0,259600.0
+6.3,Data Scientist,High School / Diploma,Cloud & DevOps (AWS/K8s),Full-Time,948000.0,1243500.0
+7.7,ML Engineer,High School / Diploma,System Design & Microservices,Full-Time,1005000.0,1590600.0
+1.6,Data Analyst,,System Design & Microservices,Full-Time,670000.0,917700.0
+9.0,ML Engineer,,Cloud & DevOps (AWS/K8s),Full-Time,1492000.0,1796500.0
+3.8,Software Developer,B.Sc / BCA,Cloud & DevOps (AWS/K8s),Full-Time,708000.0,968500.0
+5.5,Full Stack Developer,Ph.D.,Testing & Automation,Full-Time,1356000.0,2013900.0
+5.0,Backend Developer,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,901000.0,1523200.0
+0.4,Product Manager,B.Tech / B.E.,React & Node.js,Full-Time,0.0,711700.0
+10.5,Full Stack Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1492000.0,1940200.0
+1.6,Product Manager,M.Tech / M.E.,System Design & Microservices,Full-Time,0.0,1030300.0
+11.3,Software Developer,M.Tech / M.E.,Testing & Automation,Full-Time,1829000.0,2358900.0
+5.7,Software Developer,B.Tech / B.E.,Testing & Automation,Remote Full-Time,987000.0,1354200.0
+6.8,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,1023000.0,1339400.0
+1.9,DevOps Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,750000.0,1018100.0
+22.0,ML Engineer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,3223000.0,4154200.0
+,UI/UX Designer,MCA / M.Sc,Java & Spring Boot,Contract,533000.0,755300.0
+7.8,Product Manager,B.Tech / B.E.,Python & Machine Learning,Full-Time,1333000.0,1893700.0
+1.7,QA Engineer,MCA / M.Sc,Java & Spring Boot,Full-Time,,748400.0
+13.3,Data Scientist,B.Sc / BCA,React & Node.js,Full-Time,1584000.0,2289500.0
+1.3,Frontend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,484000.0,615700.0
+2.2,Software Developer,M.Tech / M.E.,Java & Spring Boot,Contract,0.0,1004600.0
+6.0,Software Developer,B.Sc / BCA,React & Node.js,Full-Time,904000.0,1219300.0
+5.7,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,947000.0,1446200.0
+4.6,Full Stack Developer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,905000.0,1360000.0
+0.7,Backend Developer,Ph.D.,Python & Machine Learning,Full-Time,0.0,1015700.0
+3.1,Data Scientist,B.Tech / B.E.,System Design & Microservices,Full-Time,840000.0,1226900.0
+5.0,Software Developer,MCA / M.Sc,Java & Spring Boot,Remote Full-Time,875000.0,1340000.0
+5.9,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,1016000.0,1447000.0
+16.8,Data Scientist,M.Tech / M.E.,React & Node.js,Remote Full-Time,2689000.0,3934600.0
+2.3,ML Engineer,MCA / M.Sc,SQL & Data Analytics,Contract,790000.0,876900.0
+4.3,Data Scientist,B.Tech / B.E.,System Design & Microservices,Full-Time,1108000.0,1330600.0
+1.9,Product Manager,B.Sc / BCA,React & Node.js,Full-Time,0.0,907400.0
+4.2,ML Engineer,M.Tech / M.E.,React & Node.js,Full-Time,1129000.0,1521600.0
+3.1,Data Analyst,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,752000.0,951900.0
+3.1,Data Analyst,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Remote Full-Time,651000.0,1069200.0
+4.9,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,962000.0,1228800.0
+9.8,Frontend Developer,MCA / M.Sc,Testing & Automation,Full-Time,1427000.0,1966600.0
+6.4,Backend Developer,MCA / M.Sc,SQL & Data Analytics,Full-Time,1061000.0,1554900.0
+4.2,Data Analyst,MBA,UI/UX & Figma,Remote Full-Time,954000.0,1254000.0
+,Software Developer,Ph.D.,Testing & Automation,Full-Time,982000.0,1343300.0
+7.2,Data Scientist,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1766400.0
+4.3,Software Developer,MBA,System Design & Microservices,Full-Time,981000.0,1384700.0
+4.4,Data Analyst,B.Sc / BCA,Testing & Automation,Contract,611000.0,884400.0
+4.9,Data Analyst,MBA,SQL & Data Analytics,Full-Time,1033000.0,1233000.0
+6.9,Data Scientist,B.Tech / B.E.,React & Node.js,Full-Time,1246000.0,1797300.0
+4.5,Software Developer,High School / Diploma,System Design & Microservices,Full-Time,699000.0,914700.0
+3.8,Data Scientist,MCA / M.Sc,Testing & Automation,Full-Time,976000.0,1251500.0
+3.1,ML Engineer,B.Sc / BCA,SQL & Data Analytics,Full-Time,695000.0,1213400.0
+0.5,Frontend Developer,M.Tech / M.E.,Testing & Automation,Full-Time,0.0,710700.0
+3.7,Software Developer,M.Tech / M.E.,UI/UX & Figma,Full-Time,0.0,1193800.0
+14.0,Frontend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,1857000.0,2659000.0
+2.5,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,614000.0,850000.0
+18.5,Full Stack Developer,High School / Diploma,System Design & Microservices,Full-Time,1921000.0,2559500.0
+0.7,DevOps Engineer,MCA / M.Sc,Python & Machine Learning,Internship,0.0,329100.0
+1.8,DevOps Engineer,Ph.D.,System Design & Microservices,Full-Time,917000.0,1254000.0
+2.2,QA Engineer,B.Sc / BCA,Java & Spring Boot,Full-Time,457000.0,659000.0
+1.4,Cloud Architect,B.Sc / BCA,SQL & Data Analytics,Full-Time,767000.0,883900.0
+3.2,DevOps Engineer,B.Tech / B.E.,System Design & Microservices,Contract,778000.0,1206500.0
+0.9,QA Engineer,B.Tech / B.E.,Java & Spring Boot,Internship,0.0,203800.0
+3.5,Data Scientist,MCA / M.Sc,Testing & Automation,Full-Time,866000.0,1161000.0
+0.3,Software Developer,High School / Diploma,Cloud & DevOps (AWS/K8s),Internship,0.0,161900.0
+3.7,Frontend Developer,M.Tech / M.E.,UI/UX & Figma,Full-Time,0.0,1116200.0
+8.9,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,2142300.0
+2.6,DevOps Engineer,MBA,Python & Machine Learning,Full-Time,917000.0,1282400.0
+7.0,Data Analyst,B.Tech / B.E.,System Design & Microservices,Contract,989000.0,1599000.0
+0.6,Cloud Architect,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,1015600.0
+3.5,Full Stack Developer,Ph.D.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,1717800.0
+3.0,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Full-Time,848000.0,1109700.0
+6.6,Cloud Architect,B.Sc / BCA,Java & Spring Boot,Remote Full-Time,1156000.0,1441400.0
+0.6,Frontend Developer,MBA,Testing & Automation,Full-Time,0.0,720100.0
+5.7,Data Analyst,B.Tech / B.E.,Testing & Automation,Remote Full-Time,822000.0,1137800.0
+3.0,Software Developer,B.Sc / BCA,System Design & Microservices,Remote Full-Time,669000.0,913100.0
+3.1,Data Analyst,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,665000.0,846800.0
+6.6,Frontend Developer,MCA / M.Sc,Java & Spring Boot,Full-Time,0.0,1576800.0
+6.8,Data Scientist,MCA / M.Sc,Python & Machine Learning,Full-Time,1386000.0,1632200.0
+4.6,Full Stack Developer,MCA / M.Sc,System Design & Microservices,Full-Time,0.0,1375500.0
+6.0,Full Stack Developer,MBA,System Design & Microservices,Full-Time,1285000.0,1777200.0
+7.5,Full Stack Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,1126000.0,1795200.0
+3.8,Full Stack Developer,M.Tech / M.E.,SQL & Data Analytics,Contract,857000.0,1186200.0
+5.3,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,1412900.0
+0.2,Software Developer,B.Sc / BCA,Testing & Automation,Remote Full-Time,0.0,604200.0
+4.3,Data Analyst,B.Sc / BCA,System Design & Microservices,Full-Time,652000.0,989400.0
+2.7,Data Scientist,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,900000.0,1281900.0
+11.7,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Full-Time,1881000.0,2423000.0
+3.3,Data Analyst,High School / Diploma,System Design & Microservices,Full-Time,582000.0,749300.0
+6.7,Frontend Developer,MCA / M.Sc,Testing & Automation,Remote Full-Time,1066000.0,1513900.0
+7.0,Software Developer,MCA / M.Sc,Testing & Automation,Remote Full-Time,1077000.0,1412700.0
+9.2,Data Scientist,High School / Diploma,Testing & Automation,Full-Time,0.0,1592900.0
+3.1,Data Analyst,B.Sc / BCA,UI/UX & Figma,Full-Time,522000.0,821600.0
+5.5,ML Engineer,MBA,System Design & Microservices,Full-Time,1435000.0,1859800.0
+7.5,Data Scientist,B.Tech / B.E.,Testing & Automation,Full-Time,1363000.0,1919700.0
+0.8,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,0.0,919700.0
+4.6,Software Developer,High School / Diploma,Python & Machine Learning,Full-Time,625000.0,990800.0
+8.9,Data Scientist,B.Sc / BCA,React & Node.js,Full-Time,1361000.0,1779700.0
+3.5,Data Scientist,MCA / M.Sc,UI/UX & Figma,Full-Time,950000.0,1405000.0
+8.4,Software Developer,B.Tech / B.E.,Testing & Automation,Full-Time,1183000.0,1386600.0
+0.7,Frontend Developer,High School / Diploma,System Design & Microservices,Full-Time,0.0,528500.0
+1.6,Backend Developer,M.Tech / M.E.,React & Node.js,Full-Time,,813600.0
+4.8,Backend Developer,M.Tech / M.E.,System Design & Microservices,Full-Time,1028000.0,1308800.0
+3.7,QA Engineer,MCA / M.Sc,Java & Spring Boot,Full-Time,735000.0,1061500.0
+0.9,QA Engineer,MCA / M.Sc,System Design & Microservices,Internship,0.0,261800.0
+0.9,Backend Developer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,0.0,730000.0
+5.8,Software Developer,High School / Diploma,React & Node.js,Full-Time,804000.0,1070500.0
+3.9,Cloud Architect,B.Sc / BCA,System Design & Microservices,Full-Time,1076000.0,1294400.0
+2.6,UI/UX Designer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,836200.0
+2.5,ML Engineer,B.Tech / B.E.,UI/UX & Figma,Full-Time,730000.0,1029800.0
+6.3,Software Developer,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,0.0,1764700.0
+0.7,Software Developer,Ph.D.,System Design & Microservices,Full-Time,0.0,947600.0
+9.7,UI/UX Designer,M.Tech / M.E.,UI/UX & Figma,Full-Time,1425000.0,1877900.0
+0.5,Backend Developer,MBA,System Design & Microservices,Full-Time,0.0,887100.0
+3.6,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,754000.0,1114000.0
+4.5,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,798000.0,1071200.0
+8.6,ML Engineer,B.Tech / B.E.,Testing & Automation,Full-Time,0.0,2308800.0
+3.6,UI/UX Designer,High School / Diploma,Python & Machine Learning,Full-Time,0.0,863500.0
+0.9,Software Developer,B.Tech / B.E.,Cloud & DevOps (AWS/K8s),Full-Time,0.0,879900.0
+6.3,DevOps Engineer,B.Sc / BCA,React & Node.js,Full-Time,970000.0,1215500.0
+0.9,Cloud Architect,MBA,Java & Spring Boot,Internship,0.0,418800.0
+3.7,Frontend Developer,MCA / M.Sc,Java & Spring Boot,Full-Time,0.0,1052800.0
+4.0,Data Scientist,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1445700.0
+8.4,Frontend Developer,MBA,Python & Machine Learning,Full-Time,0.0,2106700.0
+4.3,Software Developer,MCA / M.Sc,Testing & Automation,Full-Time,853000.0,1156300.0
+9.6,Data Analyst,B.Tech / B.E.,System Design & Microservices,Full-Time,1334000.0,1829600.0
+1.8,Data Analyst,MCA / M.Sc,SQL & Data Analytics,Full-Time,0.0,850300.0
+5.3,ML Engineer,M.Tech / M.E.,Python & Machine Learning,Remote Full-Time,1325000.0,1695100.0
+4.1,Backend Developer,B.Tech / B.E.,Testing & Automation,Full-Time,867000.0,1008500.0
+7.5,Frontend Developer,B.Tech / B.E.,UI/UX & Figma,Full-Time,1172000.0,1553500.0
+7.1,Product Manager,MBA,Testing & Automation,Full-Time,1489000.0,2198500.0
+2.8,Product Manager,B.Sc / BCA,React & Node.js,Full-Time,764000.0,1061300.0
+6.3,ML Engineer,M.Tech / M.E.,UI/UX & Figma,Full-Time,1249000.0,1929100.0
+6.1,ML Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,1443000.0,1898300.0
+3.7,Software Developer,B.Tech / B.E.,Python & Machine Learning,Contract,761000.0,1050600.0
+6.1,Product Manager,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,1267000.0,1663100.0
+4.8,ML Engineer,B.Sc / BCA,Python & Machine Learning,Full-Time,953000.0,1484800.0
+5.6,Product Manager,B.Tech / B.E.,Python & Machine Learning,Contract,1231000.0,1359200.0
+4.1,Frontend Developer,B.Tech / B.E.,Java & Spring Boot,Full-Time,827000.0,1125600.0
+3.3,UI/UX Designer,B.Tech / B.E.,Testing & Automation,Full-Time,675000.0,969600.0
+0.4,Cloud Architect,B.Tech / B.E.,Python & Machine Learning,Internship,0.0,405700.0
+3.8,Data Analyst,M.Tech / M.E.,SQL & Data Analytics,Remote Full-Time,830000.0,1233300.0
+,ML Engineer,B.Sc / BCA,UI/UX & Figma,Full-Time,747000.0,1117100.0
+4.0,Frontend Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,866000.0,1210900.0
+8.0,Software Developer,M.Tech / M.E.,Cloud & DevOps (AWS/K8s),Full-Time,1445000.0,2057200.0
+2.4,Data Scientist,B.Tech / B.E.,UI/UX & Figma,Full-Time,742000.0,1003700.0
+7.8,Software Developer,B.Tech / B.E.,Testing & Automation,Contract,1096000.0,1472200.0
+3.7,Software Developer,B.Sc / BCA,SQL & Data Analytics,Full-Time,632000.0,1006300.0
+3.7,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,805000.0,1009500.0
+7.7,Software Developer,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Remote Full-Time,1252000.0,1902500.0
+6.2,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Contract,1088000.0,1163000.0
+2.2,Full Stack Developer,MBA,Testing & Automation,Full-Time,689000.0,973700.0
+5.3,Data Scientist,Ph.D.,System Design & Microservices,Full-Time,0.0,2334500.0
+2.0,Frontend Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,556000.0,840700.0
+4.5,Data Analyst,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,925000.0,1322200.0
+3.7,Software Developer,B.Sc / BCA,Java & Spring Boot,Full-Time,693000.0,842600.0
+0.4,UI/UX Designer,MBA,React & Node.js,Internship,0.0,245500.0
+3.8,Software Developer,B.Tech / B.E.,React & Node.js,Full-Time,820000.0,999800.0
+3.5,Data Analyst,M.Tech / M.E.,Java & Spring Boot,Full-Time,853000.0,1218500.0
+10.2,UI/UX Designer,M.Tech / M.E.,Java & Spring Boot,Full-Time,0.0,2647900.0
+2.1,Data Scientist,B.Sc / BCA,System Design & Microservices,Contract,620000.0,823700.0
+7.4,DevOps Engineer,B.Tech / B.E.,SQL & Data Analytics,Full-Time,1349000.0,1667000.0
+6.7,Data Scientist,B.Tech / B.E.,Java & Spring Boot,Remote Full-Time,1332000.0,1590900.0
+3.8,Full Stack Developer,B.Sc / BCA,SQL & Data Analytics,Full-Time,762000.0,1001700.0
+5.7,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,1164000.0,1555200.0
+3.8,ML Engineer,M.Tech / M.E.,UI/UX & Figma,Full-Time,990000.0,1281800.0
+4.0,Full Stack Developer,MCA / M.Sc,Java & Spring Boot,Full-Time,808000.0,1099200.0
+12.6,Cloud Architect,B.Tech / B.E.,SQL & Data Analytics,Remote Full-Time,1971000.0,2684000.0
+4.0,DevOps Engineer,B.Tech / B.E.,System Design & Microservices,Remote Full-Time,1024000.0,1423100.0
+12.0,Software Developer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1586000.0,2078400.0
+15.5,UI/UX Designer,B.Tech / B.E.,Testing & Automation,Remote Full-Time,1811000.0,3021800.0
+3.0,Product Manager,MCA / M.Sc,Cloud & DevOps (AWS/K8s),Full-Time,,1290900.0
+6.2,Backend Developer,B.Tech / B.E.,Python & Machine Learning,Contract,1088000.0,1163000.0
+7.3,Software Developer,B.Tech / B.E.,UI/UX & Figma,Remote Full-Time,1241000.0,1595700.0
+6.7,Software Developer,M.Tech / M.E.,Java & Spring Boot,Full-Time,1160000.0,1506800.0
+7.1,Full Stack Developer,B.Tech / B.E.,Testing & Automation,Full-Time,1079000.0,1718400.0
+10.2,Data Scientist,B.Sc / BCA,SQL & Data Analytics,Contract,1521000.0,1864900.0
+3.1,Data Analyst,B.Sc / BCA,UI/UX & Figma,Full-Time,522000.0,821600.0
+4.1,Cloud Architect,B.Tech / B.E.,Java & Spring Boot,Full-Time,1212000.0,1651800.0
+9.2,Data Analyst,High School / Diploma,Testing & Automation,Full-Time,0.0,1651000.0
+3.9,Full Stack Developer,B.Tech / B.E.,Python & Machine Learning,Contract,0.0,1187000.0
+0.9,Software Developer,High School / Diploma,React & Node.js,Internship,0.0,171000.0
+5.4,Software Developer,MBA,Cloud & DevOps (AWS/K8s),Full-Time,1022000.0,1482000.0
+5.9,Product Manager,MCA / M.Sc,Java & Spring Boot,Full-Time,0.0,1846900.0
+6.0,ML Engineer,B.Tech / B.E.,React & Node.js,Full-Time,0.0,1635100.0
+2.9,Frontend Developer,M.Tech / M.E.,Python & Machine Learning,Full-Time,726000.0,885800.0
+0.3,Software Developer,B.Tech / B.E.,UI/UX & Figma,Internship,0.0,207900.0
+8.1,Full Stack Developer,B.Tech / B.E.,System Design & Microservices,Full-Time,1383000.0,1684700.0
+3.0,Data Scientist,MCA / M.Sc,Testing & Automation,Full-Time,892000.0,1195400.0
+9.4,ML Engineer,B.Tech / B.E.,Python & Machine Learning,Full-Time,1661000.0,2362700.0
+5.8,DevOps Engineer,B.Tech / B.E.,System Design & Microservices,Full-Time,0.0,1772000.0
+2.6,QA Engineer,M.Tech / M.E.,SQL & Data Analytics,Full-Time,647000.0,1001200.0

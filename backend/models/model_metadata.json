@@ -1,0 +1,1645 @@
+{
+  "selected_model": "Linear Regression",
+  "selected_model_metrics": {
+    "mae": 104986.49,
+    "mse": 21462409007.86,
+    "rmse": 146500.54,
+    "r2": 0.9418,
+    "mae_lpa": 1.05,
+    "rmse_lpa": 1.465
+  },
+  "model_comparison": [
+    {
+      "model_name": "Linear Regression",
+      "is_baseline": true,
+      "mae": 104986.49,
+      "mse": 21462409007.86,
+      "rmse": 146500.54,
+      "r2": 0.9418,
+      "mae_lpa": 1.05,
+      "rmse_lpa": 1.465
+    },
+    {
+      "model_name": "Random Forest Regressor",
+      "is_baseline": false,
+      "mae": 113613.33,
+      "mse": 26248590937.17,
+      "rmse": 162014.17,
+      "r2": 0.9288,
+      "mae_lpa": 1.136,
+      "rmse_lpa": 1.62
+    },
+    {
+      "model_name": "Gradient Boosting Regressor",
+      "is_baseline": false,
+      "mae": 103419.9,
+      "mse": 21994393893.85,
+      "rmse": 148305.07,
+      "r2": 0.9404,
+      "mae_lpa": 1.034,
+      "rmse_lpa": 1.483
+    }
+  ],
+  "training_info": {
+    "random_seed": 42,
+    "total_cleaned_samples": 1197,
+    "train_samples": 957,
+    "test_samples": 240,
+    "test_split_ratio": 0.2,
+    "trained_at_utc": "2026-11-29T06:47:33.992932+00:00",
+    "features_used": [
+      "years_of_experience",
+      "previous_salary_inr",
+      "job_role",
+      "education",
+      "skills",
+      "employment_type"
+    ],
+    "target_variable": "salary_inr"
+  },
+  "cleaning_report": {
+    "raw_rows": 1220,
+    "cleaned_rows": 1197,
+    "duplicates_removed": 20,
+    "invalid_salaries_removed": 3,
+    "missing_values_before_cleaning": {
+      "years_of_experience": 14,
+      "job_role": 0,
+      "education": 12,
+      "skills": 0,
+      "employment_type": 0,
+      "previous_salary_inr": 18,
+      "salary_inr": 0
+    },
+    "missing_values_after_cleaning": {
+      "years_of_experience": 0,
+      "job_role": 0,
+      "education": 0,
+      "skills": 0,
+      "employment_type": 0,
+      "previous_salary_inr": 0,
+      "salary_inr": 0
+    }
+  },
+  "dataset_info": {
+    "dataset_name": "Employee Salary Dataset (Synthetic Academic Dataset)",
+    "source": "Reproducibly generated synthetic dataset (backend/training/generate_dataset.py, seed=42) for BTech AI & ML Project 3",
+    "is_synthetic": true,
+    "license": "MIT (Educational & Research Use)",
+    "total_raw_rows": 1220,
+    "target_variable": "salary_inr",
+    "target_description": "Annual gross employee compensation in Indian Rupees (INR). Displayed in both INR and LPA (Lakhs Per Annum = INR / 100,000).",
+    "features": [
+      {
+        "name": "years_of_experience",
+        "type": "numerical",
+        "description": "Total relevant industry experience in years (0 to 25)."
+      },
+      {
+        "name": "job_role",
+        "type": "categorical",
+        "description": "Primary job title or role in the organization."
+      },
+      {
+        "name": "education",
+        "type": "categorical",
+        "description": "Highest completed academic qualification."
+      },
+      {
+        "name": "skills",
+        "type": "categorical",
+        "description": "Primary technical skill domain."
+      },
+      {
+        "name": "employment_type",
+        "type": "categorical",
+        "description": "Employment arrangement (Full-Time, Remote Full-Time, Contract, Internship)."
+      },
+      {
+        "name": "previous_salary_inr",
+        "type": "numerical",
+        "description": "Previous annual salary in INR (0 if fresher or unavailable)."
+      }
+    ],
+    "limitations": [
+      "This is a clearly labelled synthetic dataset created for academic development and demonstration, not real-world corporate payroll records.",
+      "Real-world salaries vary significantly by company tier, city/location, negotiation, equity/RSUs, and market cycles, which are not captured here.",
+      "Model predictions are statistical estimates learned from this synthetic dataset and should not be used for actual HR compensation decisions."
+    ]
+  },
+  "feature_options": {
+    "job_role": [
+      "Backend Developer",
+      "Cloud Architect",
+      "Data Analyst",
+      "Data Scientist",
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Full Stack Developer",
+      "ML Engineer",
+      "Product Manager",
+      "QA Engineer",
+      "Software Developer",
+      "UI/UX Designer"
+    ],
+    "education": [
+      "B.Sc / BCA",
+      "B.Tech / B.E.",
+      "High School / Diploma",
+      "M.Tech / M.E.",
+      "MBA",
+      "MCA / M.Sc",
+      "Ph.D."
+    ],
+    "skills": [
+      "Cloud & DevOps (AWS/K8s)",
+      "Java & Spring Boot",
+      "Python & Machine Learning",
+      "React & Node.js",
+      "SQL & Data Analytics",
+      "System Design & Microservices",
+      "Testing & Automation",
+      "UI/UX & Figma"
+    ],
+    "employment_type": [
+      "Contract",
+      "Full-Time",
+      "Internship",
+      "Remote Full-Time"
+    ]
+  },
+  "actual_vs_predicted": [
+    {
+      "index": 1,
+      "actual_lpa": 10.22,
+      "predicted_lpa": 10.17,
+      "residual_lpa": 0.05
+    },
+    {
+      "index": 2,
+      "actual_lpa": 7.97,
+      "predicted_lpa": 9.4,
+      "residual_lpa": -1.43
+    },
+    {
+      "index": 3,
+      "actual_lpa": 10.39,
+      "predicted_lpa": 10.03,
+      "residual_lpa": 0.36
+    },
+    {
+      "index": 4,
+      "actual_lpa": 2.88,
+      "predicted_lpa": 4.22,
+      "residual_lpa": -1.34
+    },
+    {
+      "index": 5,
+      "actual_lpa": 23.98,
+      "predicted_lpa": 24.82,
+      "residual_lpa": -0.84
+    },
+    {
+      "index": 6,
+      "actual_lpa": 17.4,
+      "predicted_lpa": 16.11,
+      "residual_lpa": 1.29
+    },
+    {
+      "index": 7,
+      "actual_lpa": 13.84,
+      "predicted_lpa": 13.69,
+      "residual_lpa": 0.15
+    },
+    {
+      "index": 8,
+      "actual_lpa": 11.62,
+      "predicted_lpa": 14.04,
+      "residual_lpa": -2.42
+    },
+    {
+      "index": 9,
+      "actual_lpa": 19.29,
+      "predicted_lpa": 20.54,
+      "residual_lpa": -1.25
+    },
+    {
+      "index": 10,
+      "actual_lpa": 26.59,
+      "predicted_lpa": 26.24,
+      "residual_lpa": 0.35
+    },
+    {
+      "index": 11,
+      "actual_lpa": 11.11,
+      "predicted_lpa": 10.98,
+      "residual_lpa": 0.13
+    },
+    {
+      "index": 12,
+      "actual_lpa": 12.65,
+      "predicted_lpa": 12.33,
+      "residual_lpa": 0.33
+    },
+    {
+      "index": 13,
+      "actual_lpa": 2.07,
+      "predicted_lpa": 0.08,
+      "residual_lpa": 1.99
+    },
+    {
+      "index": 14,
+      "actual_lpa": 8.46,
+      "predicted_lpa": 9.74,
+      "residual_lpa": -1.28
+    },
+    {
+      "index": 15,
+      "actual_lpa": 19.55,
+      "predicted_lpa": 18.04,
+      "residual_lpa": 1.51
+    },
+    {
+      "index": 16,
+      "actual_lpa": 12.22,
+      "predicted_lpa": 12.37,
+      "residual_lpa": -0.15
+    },
+    {
+      "index": 17,
+      "actual_lpa": 7.84,
+      "predicted_lpa": 7.93,
+      "residual_lpa": -0.09
+    },
+    {
+      "index": 18,
+      "actual_lpa": 14.77,
+      "predicted_lpa": 10.26,
+      "residual_lpa": 4.52
+    },
+    {
+      "index": 19,
+      "actual_lpa": 8.07,
+      "predicted_lpa": 7.64,
+      "residual_lpa": 0.44
+    },
+    {
+      "index": 20,
+      "actual_lpa": 2.89,
+      "predicted_lpa": 4.77,
+      "residual_lpa": -1.88
+    },
+    {
+      "index": 21,
+      "actual_lpa": 20.68,
+      "predicted_lpa": 16.96,
+      "residual_lpa": 3.71
+    },
+    {
+      "index": 22,
+      "actual_lpa": 18.61,
+      "predicted_lpa": 16.51,
+      "residual_lpa": 2.1
+    },
+    {
+      "index": 23,
+      "actual_lpa": 9.52,
+      "predicted_lpa": 8.92,
+      "residual_lpa": 0.6
+    },
+    {
+      "index": 24,
+      "actual_lpa": 14.57,
+      "predicted_lpa": 14.8,
+      "residual_lpa": -0.23
+    },
+    {
+      "index": 25,
+      "actual_lpa": 25.23,
+      "predicted_lpa": 23.86,
+      "residual_lpa": 1.37
+    },
+    {
+      "index": 26,
+      "actual_lpa": 9.15,
+      "predicted_lpa": 9.02,
+      "residual_lpa": 0.14
+    },
+    {
+      "index": 27,
+      "actual_lpa": 14.79,
+      "predicted_lpa": 13.44,
+      "residual_lpa": 1.35
+    },
+    {
+      "index": 28,
+      "actual_lpa": 14.92,
+      "predicted_lpa": 14.24,
+      "residual_lpa": 0.69
+    },
+    {
+      "index": 29,
+      "actual_lpa": 16.18,
+      "predicted_lpa": 16.53,
+      "residual_lpa": -0.35
+    },
+    {
+      "index": 30,
+      "actual_lpa": 10.42,
+      "predicted_lpa": 10.55,
+      "residual_lpa": -0.13
+    },
+    {
+      "index": 31,
+      "actual_lpa": 15.57,
+      "predicted_lpa": 14.66,
+      "residual_lpa": 0.91
+    },
+    {
+      "index": 32,
+      "actual_lpa": 14.53,
+      "predicted_lpa": 17.2,
+      "residual_lpa": -2.67
+    },
+    {
+      "index": 33,
+      "actual_lpa": 8.44,
+      "predicted_lpa": 9.82,
+      "residual_lpa": -1.38
+    },
+    {
+      "index": 34,
+      "actual_lpa": 7.79,
+      "predicted_lpa": 8.8,
+      "residual_lpa": -1.0
+    },
+    {
+      "index": 35,
+      "actual_lpa": 18.92,
+      "predicted_lpa": 17.89,
+      "residual_lpa": 1.03
+    },
+    {
+      "index": 36,
+      "actual_lpa": 16.94,
+      "predicted_lpa": 15.97,
+      "residual_lpa": 0.97
+    },
+    {
+      "index": 37,
+      "actual_lpa": 3.23,
+      "predicted_lpa": 3.56,
+      "residual_lpa": -0.33
+    },
+    {
+      "index": 38,
+      "actual_lpa": 34.49,
+      "predicted_lpa": 34.02,
+      "residual_lpa": 0.46
+    },
+    {
+      "index": 39,
+      "actual_lpa": 6.89,
+      "predicted_lpa": 10.16,
+      "residual_lpa": -3.27
+    },
+    {
+      "index": 40,
+      "actual_lpa": 24.93,
+      "predicted_lpa": 28.72,
+      "residual_lpa": -3.79
+    },
+    {
+      "index": 41,
+      "actual_lpa": 13.63,
+      "predicted_lpa": 13.97,
+      "residual_lpa": -0.33
+    },
+    {
+      "index": 42,
+      "actual_lpa": 12.86,
+      "predicted_lpa": 13.43,
+      "residual_lpa": -0.56
+    },
+    {
+      "index": 43,
+      "actual_lpa": 10.69,
+      "predicted_lpa": 10.26,
+      "residual_lpa": 0.43
+    },
+    {
+      "index": 44,
+      "actual_lpa": 9.54,
+      "predicted_lpa": 10.05,
+      "residual_lpa": -0.51
+    },
+    {
+      "index": 45,
+      "actual_lpa": 12.98,
+      "predicted_lpa": 12.43,
+      "residual_lpa": 0.55
+    },
+    {
+      "index": 46,
+      "actual_lpa": 10.62,
+      "predicted_lpa": 11.24,
+      "residual_lpa": -0.62
+    },
+    {
+      "index": 47,
+      "actual_lpa": 6.2,
+      "predicted_lpa": 6.78,
+      "residual_lpa": -0.58
+    },
+    {
+      "index": 48,
+      "actual_lpa": 18.41,
+      "predicted_lpa": 18.58,
+      "residual_lpa": -0.18
+    },
+    {
+      "index": 49,
+      "actual_lpa": 7.52,
+      "predicted_lpa": 7.72,
+      "residual_lpa": -0.2
+    },
+    {
+      "index": 50,
+      "actual_lpa": 7.7,
+      "predicted_lpa": 7.76,
+      "residual_lpa": -0.07
+    },
+    {
+      "index": 51,
+      "actual_lpa": 10.16,
+      "predicted_lpa": 10.97,
+      "residual_lpa": -0.82
+    },
+    {
+      "index": 52,
+      "actual_lpa": 12.94,
+      "predicted_lpa": 13.59,
+      "residual_lpa": -0.64
+    },
+    {
+      "index": 53,
+      "actual_lpa": 2.6,
+      "predicted_lpa": 2.64,
+      "residual_lpa": -0.03
+    },
+    {
+      "index": 54,
+      "actual_lpa": 13.4,
+      "predicted_lpa": 13.47,
+      "residual_lpa": -0.07
+    },
+    {
+      "index": 55,
+      "actual_lpa": 7.92,
+      "predicted_lpa": 8.39,
+      "residual_lpa": -0.48
+    },
+    {
+      "index": 56,
+      "actual_lpa": 13.45,
+      "predicted_lpa": 13.93,
+      "residual_lpa": -0.49
+    },
+    {
+      "index": 57,
+      "actual_lpa": 9.05,
+      "predicted_lpa": 9.18,
+      "residual_lpa": -0.13
+    },
+    {
+      "index": 58,
+      "actual_lpa": 15.21,
+      "predicted_lpa": 16.24,
+      "residual_lpa": -1.03
+    },
+    {
+      "index": 59,
+      "actual_lpa": 13.74,
+      "predicted_lpa": 14.22,
+      "residual_lpa": -0.48
+    },
+    {
+      "index": 60,
+      "actual_lpa": 21.42,
+      "predicted_lpa": 19.77,
+      "residual_lpa": 1.65
+    },
+    {
+      "index": 61,
+      "actual_lpa": 26.02,
+      "predicted_lpa": 24.95,
+      "residual_lpa": 1.07
+    },
+    {
+      "index": 62,
+      "actual_lpa": 8.58,
+      "predicted_lpa": 9.7,
+      "residual_lpa": -1.12
+    },
+    {
+      "index": 63,
+      "actual_lpa": 10.31,
+      "predicted_lpa": 10.58,
+      "residual_lpa": -0.27
+    },
+    {
+      "index": 64,
+      "actual_lpa": 16.13,
+      "predicted_lpa": 18.79,
+      "residual_lpa": -2.66
+    },
+    {
+      "index": 65,
+      "actual_lpa": 13.48,
+      "predicted_lpa": 13.95,
+      "residual_lpa": -0.47
+    },
+    {
+      "index": 66,
+      "actual_lpa": 7.87,
+      "predicted_lpa": 7.37,
+      "residual_lpa": 0.5
+    },
+    {
+      "index": 67,
+      "actual_lpa": 8.32,
+      "predicted_lpa": 8.36,
+      "residual_lpa": -0.03
+    },
+    {
+      "index": 68,
+      "actual_lpa": 13.27,
+      "predicted_lpa": 14.21,
+      "residual_lpa": -0.93
+    },
+    {
+      "index": 69,
+      "actual_lpa": 20.64,
+      "predicted_lpa": 18.07,
+      "residual_lpa": 2.57
+    },
+    {
+      "index": 70,
+      "actual_lpa": 12.17,
+      "predicted_lpa": 12.51,
+      "residual_lpa": -0.34
+    },
+    {
+      "index": 71,
+      "actual_lpa": 13.56,
+      "predicted_lpa": 13.99,
+      "residual_lpa": -0.42
+    },
+    {
+      "index": 72,
+      "actual_lpa": 12.84,
+      "predicted_lpa": 11.6,
+      "residual_lpa": 1.23
+    },
+    {
+      "index": 73,
+      "actual_lpa": 10.02,
+      "predicted_lpa": 9.82,
+      "residual_lpa": 0.19
+    },
+    {
+      "index": 74,
+      "actual_lpa": 11.23,
+      "predicted_lpa": 13.17,
+      "residual_lpa": -1.94
+    },
+    {
+      "index": 75,
+      "actual_lpa": 6.25,
+      "predicted_lpa": 6.59,
+      "residual_lpa": -0.34
+    },
+    {
+      "index": 76,
+      "actual_lpa": 10.48,
+      "predicted_lpa": 9.52,
+      "residual_lpa": 0.96
+    },
+    {
+      "index": 77,
+      "actual_lpa": 12.96,
+      "predicted_lpa": 12.58,
+      "residual_lpa": 0.38
+    },
+    {
+      "index": 78,
+      "actual_lpa": 6.33,
+      "predicted_lpa": 5.64,
+      "residual_lpa": 0.69
+    },
+    {
+      "index": 79,
+      "actual_lpa": 14.79,
+      "predicted_lpa": 13.9,
+      "residual_lpa": 0.89
+    },
+    {
+      "index": 80,
+      "actual_lpa": 17.12,
+      "predicted_lpa": 15.32,
+      "residual_lpa": 1.8
+    }
+  ],
+  "eda_summary": {
+    "salary_distribution": [
+      {
+        "range": "1.6-5.6 LPA",
+        "count": 78
+      },
+      {
+        "range": "5.6-9.6 LPA",
+        "count": 257
+      },
+      {
+        "range": "9.6-13.6 LPA",
+        "count": 404
+      },
+      {
+        "range": "13.6-17.6 LPA",
+        "count": 233
+      },
+      {
+        "range": "17.6-21.6 LPA",
+        "count": 119
+      },
+      {
+        "range": "21.6-25.6 LPA",
+        "count": 51
+      },
+      {
+        "range": "25.6-29.6 LPA",
+        "count": 31
+      },
+      {
+        "range": "29.6-33.6 LPA",
+        "count": 16
+      },
+      {
+        "range": "33.6-37.5 LPA",
+        "count": 5
+      },
+      {
+        "range": "37.5-41.5 LPA",
+        "count": 3
+      }
+    ],
+    "experience_vs_salary": [
+      {
+        "experience": 4.3,
+        "salary_lpa": 10.22,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 2.7,
+        "salary_lpa": 7.97,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 3.1,
+        "salary_lpa": 10.39,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 0.7,
+        "salary_lpa": 2.88,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 11.3,
+        "salary_lpa": 23.98,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 4.3,
+        "salary_lpa": 17.4,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 3.1,
+        "salary_lpa": 13.84,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 4.9,
+        "salary_lpa": 11.62,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 11.3,
+        "salary_lpa": 19.29,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 14.0,
+        "salary_lpa": 26.59,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 2.2,
+        "salary_lpa": 11.11,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 4.9,
+        "salary_lpa": 12.65,
+        "role": "Cloud Architect"
+      },
+      {
+        "experience": 0.1,
+        "salary_lpa": 2.07,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 1.6,
+        "salary_lpa": 8.46,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 8.4,
+        "salary_lpa": 19.55,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 4.9,
+        "salary_lpa": 12.22,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 1.3,
+        "salary_lpa": 7.84,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 4.0,
+        "salary_lpa": 14.77,
+        "role": "UI/UX Designer"
+      },
+      {
+        "experience": 1.7,
+        "salary_lpa": 8.07,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 0.2,
+        "salary_lpa": 2.89,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 7.5,
+        "salary_lpa": 20.68,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 5.9,
+        "salary_lpa": 18.61,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 3.3,
+        "salary_lpa": 9.52,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 6.3,
+        "salary_lpa": 14.57,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 11.6,
+        "salary_lpa": 25.23,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 1.2,
+        "salary_lpa": 9.15,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 3.8,
+        "salary_lpa": 14.79,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 4.4,
+        "salary_lpa": 14.92,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 7.1,
+        "salary_lpa": 16.18,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 2.0,
+        "salary_lpa": 10.42,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 5.1,
+        "salary_lpa": 15.57,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 8.0,
+        "salary_lpa": 14.53,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 2.3,
+        "salary_lpa": 8.44,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 4.9,
+        "salary_lpa": 7.79,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 6.2,
+        "salary_lpa": 18.92,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 4.7,
+        "salary_lpa": 16.94,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 0.2,
+        "salary_lpa": 3.23,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 18.3,
+        "salary_lpa": 34.49,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 4.0,
+        "salary_lpa": 6.89,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 15.3,
+        "salary_lpa": 24.93,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 5.7,
+        "salary_lpa": 13.63,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 4.0,
+        "salary_lpa": 12.86,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 3.1,
+        "salary_lpa": 10.69,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 4.3,
+        "salary_lpa": 9.54,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 5.7,
+        "salary_lpa": 12.98,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 4.3,
+        "salary_lpa": 10.62,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 1.3,
+        "salary_lpa": 6.2,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 5.4,
+        "salary_lpa": 18.41,
+        "role": "Cloud Architect"
+      },
+      {
+        "experience": 0.6,
+        "salary_lpa": 7.52,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 1.8,
+        "salary_lpa": 7.7,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 0.7,
+        "salary_lpa": 10.16,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 3.9,
+        "salary_lpa": 12.94,
+        "role": "Cloud Architect"
+      },
+      {
+        "experience": 0.6,
+        "salary_lpa": 2.6,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 4.9,
+        "salary_lpa": 13.4,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 0.8,
+        "salary_lpa": 7.92,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 4.8,
+        "salary_lpa": 13.45,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 2.8,
+        "salary_lpa": 9.05,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 6.7,
+        "salary_lpa": 15.21,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 7.8,
+        "salary_lpa": 13.74,
+        "role": "UI/UX Designer"
+      },
+      {
+        "experience": 8.9,
+        "salary_lpa": 21.42,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 11.3,
+        "salary_lpa": 26.02,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 3.2,
+        "salary_lpa": 8.58,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 4.3,
+        "salary_lpa": 10.31,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 9.5,
+        "salary_lpa": 16.13,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 4.6,
+        "salary_lpa": 13.48,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 1.9,
+        "salary_lpa": 7.87,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 1.7,
+        "salary_lpa": 8.32,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 3.4,
+        "salary_lpa": 13.27,
+        "role": "DevOps Engineer"
+      },
+      {
+        "experience": 6.5,
+        "salary_lpa": 20.64,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 4.3,
+        "salary_lpa": 12.17,
+        "role": "UI/UX Designer"
+      },
+      {
+        "experience": 5.5,
+        "salary_lpa": 13.56,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 5.5,
+        "salary_lpa": 12.84,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 3.8,
+        "salary_lpa": 10.02,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 5.6,
+        "salary_lpa": 11.23,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 0.4,
+        "salary_lpa": 6.25,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 2.8,
+        "salary_lpa": 10.48,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 3.5,
+        "salary_lpa": 12.96,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 1.0,
+        "salary_lpa": 6.33,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 5.8,
+        "salary_lpa": 14.79,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 4.5,
+        "salary_lpa": 17.12,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 6.1,
+        "salary_lpa": 16.63,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 0.9,
+        "salary_lpa": 3.63,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 19.9,
+        "salary_lpa": 26.24,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 7.2,
+        "salary_lpa": 15.33,
+        "role": "UI/UX Designer"
+      },
+      {
+        "experience": 17.0,
+        "salary_lpa": 30.26,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 0.2,
+        "salary_lpa": 5.56,
+        "role": "UI/UX Designer"
+      },
+      {
+        "experience": 2.2,
+        "salary_lpa": 9.75,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 3.6,
+        "salary_lpa": 11.82,
+        "role": "DevOps Engineer"
+      },
+      {
+        "experience": 3.4,
+        "salary_lpa": 9.33,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 7.1,
+        "salary_lpa": 19.42,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 0.7,
+        "salary_lpa": 6.49,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 19.2,
+        "salary_lpa": 35.15,
+        "role": "Cloud Architect"
+      },
+      {
+        "experience": 7.5,
+        "salary_lpa": 17.54,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 2.7,
+        "salary_lpa": 10.07,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 2.4,
+        "salary_lpa": 10.64,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 0.2,
+        "salary_lpa": 2.41,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 5.8,
+        "salary_lpa": 16.73,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 1.3,
+        "salary_lpa": 11.58,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 5.0,
+        "salary_lpa": 10.65,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 3.5,
+        "salary_lpa": 11.42,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 3.7,
+        "salary_lpa": 10.51,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 0.5,
+        "salary_lpa": 2.67,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 12.1,
+        "salary_lpa": 22.6,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 3.7,
+        "salary_lpa": 8.78,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 4.7,
+        "salary_lpa": 13.21,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 15.0,
+        "salary_lpa": 30.17,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 3.8,
+        "salary_lpa": 12.82,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 14.6,
+        "salary_lpa": 30.62,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 1.9,
+        "salary_lpa": 10.29,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 2.9,
+        "salary_lpa": 9.17,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 4.6,
+        "salary_lpa": 13.43,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 4.1,
+        "salary_lpa": 11.28,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 3.2,
+        "salary_lpa": 12.6,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 2.5,
+        "salary_lpa": 8.97,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 2.2,
+        "salary_lpa": 7.93,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 9.4,
+        "salary_lpa": 23.63,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 4.6,
+        "salary_lpa": 12.13,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 3.8,
+        "salary_lpa": 10.72,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 4.0,
+        "salary_lpa": 9.75,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 1.1,
+        "salary_lpa": 6.95,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 6.4,
+        "salary_lpa": 13.18,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 9.5,
+        "salary_lpa": 14.66,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 4.3,
+        "salary_lpa": 12.84,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 6.3,
+        "salary_lpa": 17.42,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 4.1,
+        "salary_lpa": 11.26,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 3.9,
+        "salary_lpa": 12.58,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 8.4,
+        "salary_lpa": 21.72,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 2.1,
+        "salary_lpa": 9.67,
+        "role": "Cloud Architect"
+      },
+      {
+        "experience": 1.5,
+        "salary_lpa": 5.02,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 1.3,
+        "salary_lpa": 10.51,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 6.8,
+        "salary_lpa": 20.12,
+        "role": "DevOps Engineer"
+      },
+      {
+        "experience": 6.3,
+        "salary_lpa": 12.15,
+        "role": "DevOps Engineer"
+      },
+      {
+        "experience": 10.3,
+        "salary_lpa": 26.58,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 6.3,
+        "salary_lpa": 14.48,
+        "role": "Full Stack Developer"
+      },
+      {
+        "experience": 2.7,
+        "salary_lpa": 7.77,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 14.3,
+        "salary_lpa": 27.28,
+        "role": "UI/UX Designer"
+      },
+      {
+        "experience": 3.6,
+        "salary_lpa": 10.37,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 4.5,
+        "salary_lpa": 12.28,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 7.1,
+        "salary_lpa": 16.23,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 2.4,
+        "salary_lpa": 10.21,
+        "role": "DevOps Engineer"
+      },
+      {
+        "experience": 2.9,
+        "salary_lpa": 8.86,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 3.7,
+        "salary_lpa": 11.16,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 3.6,
+        "salary_lpa": 10.45,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 6.3,
+        "salary_lpa": 15.22,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 2.9,
+        "salary_lpa": 8.76,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 1.6,
+        "salary_lpa": 6.88,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 5.2,
+        "salary_lpa": 12.81,
+        "role": "Backend Developer"
+      },
+      {
+        "experience": 3.6,
+        "salary_lpa": 10.37,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 8.1,
+        "salary_lpa": 15.93,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 6.8,
+        "salary_lpa": 15.04,
+        "role": "ML Engineer"
+      },
+      {
+        "experience": 0.9,
+        "salary_lpa": 10.09,
+        "role": "Product Manager"
+      },
+      {
+        "experience": 5.3,
+        "salary_lpa": 15.07,
+        "role": "QA Engineer"
+      },
+      {
+        "experience": 2.8,
+        "salary_lpa": 8.31,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 4.5,
+        "salary_lpa": 11.15,
+        "role": "Data Analyst"
+      },
+      {
+        "experience": 3.6,
+        "salary_lpa": 14.53,
+        "role": "Software Developer"
+      },
+      {
+        "experience": 1.9,
+        "salary_lpa": 10.96,
+        "role": "Cloud Architect"
+      },
+      {
+        "experience": 8.1,
+        "salary_lpa": 19.03,
+        "role": "Frontend Developer"
+      },
+      {
+        "experience": 7.3,
+        "salary_lpa": 16.91,
+        "role": "DevOps Engineer"
+      },
+      {
+        "experience": 4.3,
+        "salary_lpa": 13.06,
+        "role": "Data Scientist"
+      },
+      {
+        "experience": 5.6,
+        "salary_lpa": 11.27,
+        "role": "Frontend Developer"
+      }
+    ],
+    "job_role_vs_salary": [
+      {
+        "role": "Cloud Architect",
+        "avg_lpa": 16.66,
+        "count": 60
+      },
+      {
+        "role": "ML Engineer",
+        "avg_lpa": 14.68,
+        "count": 97
+      },
+      {
+        "role": "Product Manager",
+        "avg_lpa": 14.54,
+        "count": 53
+      },
+      {
+        "role": "Data Scientist",
+        "avg_lpa": 14.31,
+        "count": 106
+      },
+      {
+        "role": "DevOps Engineer",
+        "avg_lpa": 13.86,
+        "count": 75
+      },
+      {
+        "role": "Full Stack Developer",
+        "avg_lpa": 13.44,
+        "count": 144
+      },
+      {
+        "role": "Frontend Developer",
+        "avg_lpa": 12.63,
+        "count": 111
+      },
+      {
+        "role": "Software Developer",
+        "avg_lpa": 12.52,
+        "count": 227
+      },
+      {
+        "role": "UI/UX Designer",
+        "avg_lpa": 12.06,
+        "count": 50
+      },
+      {
+        "role": "Backend Developer",
+        "avg_lpa": 11.86,
+        "count": 106
+      },
+      {
+        "role": "Data Analyst",
+        "avg_lpa": 11.78,
+        "count": 108
+      },
+      {
+        "role": "QA Engineer",
+        "avg_lpa": 10.08,
+        "count": 60
+      }
+    ],
+    "education_vs_salary": [
+      {
+        "education": "Ph.D.",
+        "avg_lpa": 16.15,
+        "count": 44
+      },
+      {
+        "education": "M.Tech / M.E.",
+        "avg_lpa": 14.5,
+        "count": 169
+      },
+      {
+        "education": "MBA",
+        "avg_lpa": 14.11,
+        "count": 109
+      },
+      {
+        "education": "MCA / M.Sc",
+        "avg_lpa": 13.22,
+        "count": 157
+      },
+      {
+        "education": "B.Tech / B.E.",
+        "avg_lpa": 12.86,
+        "count": 526
+      },
+      {
+        "education": "B.Sc / BCA",
+        "avg_lpa": 11.4,
+        "count": 143
+      },
+      {
+        "education": "High School / Diploma",
+        "avg_lpa": 10.18,
+        "count": 49
+      }
+    ],
+    "experience_groups": [
+      {
+        "group": "0-2 yrs",
+        "avg_lpa": 6.91,
+        "min_lpa": 1.62,
+        "max_lpa": 15.32,
+        "count": 266
+      },
+      {
+        "group": "2-5 yrs",
+        "avg_lpa": 11.39,
+        "min_lpa": 2.66,
+        "max_lpa": 33.21,
+        "count": 500
+      },
+      {
+        "group": "5-10 yrs",
+        "avg_lpa": 16.92,
+        "min_lpa": 10.58,
+        "max_lpa": 29.05,
+        "count": 343
+      },
+      {
+        "group": "10+ yrs",
+        "avg_lpa": 26.49,
+        "min_lpa": 15.52,
+        "max_lpa": 41.54,
+        "count": 88
+      }
+    ],
+    "correlations": {
+      "years_of_experience": {
+        "years_of_experience": 1.0,
+        "previous_salary_inr": 0.645,
+        "salary_inr": 0.902
+      },
+      "previous_salary_inr": {
+        "years_of_experience": 0.645,
+        "previous_salary_inr": 1.0,
+        "salary_inr": 0.623
+      },
+      "salary_inr": {
+        "years_of_experience": 0.902,
+        "previous_salary_inr": 0.623,
+        "salary_inr": 1.0
+      }
+    }
+  }
+}
